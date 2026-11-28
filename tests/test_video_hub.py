@@ -1,4 +1,4 @@
-"""Unit tests for Video-Skills-Hub sync, format scoring, and SKILL.md customizer."""
+"""Unit tests for Video-Skills-Hub sync, format scoring, installer, and SKILL.md customizer."""
 
 from __future__ import annotations
 
@@ -7,21 +7,45 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from skill_customizer import customize_skill, list_skills
+from install_skills import install_skills
+from skill_customizer import customize_skill, list_skills, resolve_creator_style
 from sync_video_radar import compute_video_score, infer_video_format, sync_video_repos
 
 ROOT = Path(__file__).resolve().parents[1]
 
 
 class TestVideoSkillsHub(unittest.TestCase):
-    def test_skills_exist_and_customize(self) -> None:
+    def test_10_skills_exist_and_customize_with_creator_style(self) -> None:
         skills = list_skills()
-        self.assertGreaterEqual(len(skills), 5)
+        self.assertGreaterEqual(len(skills), 10)
         for name in skills:
-            rendered = customize_skill(name, niche="AI Coding", platform="YouTube Shorts", duration=30)
+            rendered = customize_skill(
+                name,
+                niche="AI Coding",
+                platform="YouTube Shorts",
+                duration=30,
+                creator="mrbeast",
+            )
             self.assertIn("AI Coding", rendered)
             self.assertIn("YouTube Shorts", rendered)
+            self.assertIn("MrBeast-Style", rendered)
             self.assertNotIn("{{NICHE}}", rendered)
+            self.assertNotIn("{{CREATOR_STYLE}}", rendered)
+
+        self.assertIn("@veritasium", resolve_creator_style("@veritasium"))
+
+    def test_install_skills_into_custom_directory(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            dest = Path(tmp) / "agent-skills"
+            installed = install_skills(target="custom", custom_dest=dest, skill_names=["viral-hook-shorts"])
+            self.assertEqual(len(installed), 1)
+            self.assertTrue((dest / "viral-hook-shorts" / "SKILL.md").exists())
+
+    def test_preview_svgs_exist_for_all_formats(self) -> None:
+        formats = json.loads((ROOT / "formats.json").read_text(encoding="utf-8"))
+        self.assertEqual(len(formats), 6)
+        for fmt in formats:
+            self.assertTrue((ROOT / fmt["preview"]).exists(), f"Missing preview SVG: {fmt['preview']}")
 
     def test_format_inference_and_scoring(self) -> None:
         self.assertEqual(infer_video_format("remotion-dev/remotion", "Create videos in React", ["remotion"]), "React Code-to-Video (Remotion)")

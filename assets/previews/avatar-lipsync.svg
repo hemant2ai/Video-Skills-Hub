@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" width="480" height="270">
+  <defs>
+    <style>
+      @keyframes speak { 0%,100% { rx: 9; ry: 3; } 50% { rx: 10; ry: 6; } }
+      @keyframes badge { 0%,100% { opacity: 0.75; } 50% { opacity: 1; } }
+      .mouth { animation: speak 0.5s ease-in-out infinite; }
+      .lang { animation: badge 2s ease-in-out infinite; }
+    </style>
+  </defs>
+  <rect width="480" height="270" rx="14" fill="#0c1427"/>
+  <text x="24" y="34" fill="#c084fc" font-family="system-ui,sans-serif" font-size="13" font-weight="700">AI AVATAR &amp; MULTILINGUAL LIP-SYNC</text>
+  <rect x="44" y="54" width="210" height="176" rx="14" fill="#1e293b" stroke="#8b5cf6" stroke-width="2"/>
+  <circle cx="149" cy="120" r="36" fill="#fcd34d"/>
+  <circle cx="136" cy="114" r="4" fill="#0f172a"/><circle cx="162" cy="114" r="4" fill="#0f172a"/>
+  <ellipse class="mouth" cx="149" cy="134" rx="9" ry="4" fill="#be123c"/>
+  <path d="M 105 206 C 105 170 193 170 193 206" fill="#38bdf8"/>
+  <g class="lang">
+    <rect x="280" y="72" width="160" height="36" rx="8" fill="#1e293b" stroke="#22c55e"/><text x="296" y="95" fill="#4ade80" font-family="system-ui,sans-serif" font-size="13" font-weight="700">EN → Hindi Dub</text>
+    <rect x="280" y="122" width="160" height="36" rx="8" fill="#1e293b" stroke="#38bdf8"/><text x="296" y="145" fill="#7dd3fc" font-family="system-ui,sans-serif" font-size="13" font-weight="700">EN → Spanish Dub</text>
+    <rect x="280" y="172" width="160" height="36" rx="8" fill="#1e293b" stroke="#f59e0b"/><text x="296" y="195" fill="#fbbf24" font-family="system-ui,sans-serif" font-size="13" font-weight="700">EN → Japanese Dub</text>
+  </g>
+</svg>

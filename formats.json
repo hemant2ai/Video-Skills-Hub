@@ -2,6 +2,7 @@
   {
     "id": "hyperframes-web",
     "name": "Web / HTML-to-Video (Hyperframes / CSS Motion)",
+    "preview": "assets/previews/hyperframes-web.svg",
     "best_for": "High-polish SaaS demos, agent-authored motion graphics, interactive charts",
     "speed": "Fast (seconds)",
     "cost": "$0 Local",
@@ -14,6 +15,7 @@
   {
     "id": "remotion",
     "name": "React Code-to-Video (Remotion)",
+    "preview": "assets/previews/remotion.svg",
     "best_for": "Reusable SaaS templates, data-driven videos, personalized batch videos",
     "speed": "Medium",
     "cost": "$0 Open-Source / Cloud Optional",
@@ -26,6 +28,7 @@
   {
     "id": "manim",
     "name": "Math & Diagram Animation (Manim)",
+    "preview": "assets/previews/manim.svg",
     "best_for": "AI architecture explainers, math/algorithm visuals, 3Blue1Brown-style tutorials",
     "speed": "Medium",
     "cost": "$0 Local",
@@ -38,6 +41,7 @@
   {
     "id": "ffmpeg-shorts",
     "name": "FFmpeg + TTS + Captions Pipeline",
+    "preview": "assets/previews/ffmpeg-shorts.svg",
     "best_for": "Automated daily faceless Shorts/Reels/TikToks, clips, subtitles, batch assembly",
     "speed": "Very Fast",
     "cost": "$0 Local (or low-cost TTS)",
@@ -50,6 +54,7 @@
   {
     "id": "genai-video",
     "name": "Generative AI Video (Omni Flash / Open-Sora / Wan)",
+    "preview": "assets/previews/genai-video.svg",
     "best_for": "Cinematic storytelling, commercial hooks, product B-roll, image-to-video",
     "speed": "Medium (10–60s/clip)",
     "cost": "API Credits or Heavy GPU",
@@ -62,6 +67,7 @@
   {
     "id": "avatar-lipsync",
     "name": "AI Avatar & Lip-Sync (LivePortrait / SadTalker)",
+    "preview": "assets/previews/avatar-lipsync.svg",
     "best_for": "Multilingual dubbing, founder updates, faceless tutorials",
     "speed": "Medium",
     "cost": "Local GPU or API",

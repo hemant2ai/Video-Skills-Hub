@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" width="480" height="270">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <style>
+      @keyframes slideCard { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
+      @keyframes moveCursor { 0% { transform: translate(120px, 160px); } 50% { transform: translate(250px, 120px); } 100% { transform: translate(120px, 160px); } }
+      @keyframes pulseBtn { 0%,100% { opacity: 0.85; } 50% { opacity: 1; } }
+      .card { animation: slideCard 3.2s ease-in-out infinite; }
+      .cursor { animation: moveCursor 3.2s ease-in-out infinite; }
+      .cta { animation: pulseBtn 1.6s ease-in-out infinite; }
+    </style>
+  </defs>
+  <rect width="480" height="270" rx="14" fill="url(#bg1)"/>
+  <text x="24" y="34" fill="#38bdf8" font-family="system-ui,sans-serif" font-size="13" font-weight="700">WEB / HTML-TO-VIDEO (HYPERFRAMES)</text>
+  <g class="card">
+    <rect x="44" y="54" width="392" height="176" rx="12" fill="#111827" stroke="#334155" stroke-width="2"/>
+    <circle cx="64" cy="72" r="5" fill="#ef4444"/><circle cx="80" cy="72" r="5" fill="#f59e0b"/><circle cx="96" cy="72" r="5" fill="#22c55e"/>
+    <rect x="64" y="92" width="180" height="16" rx="4" fill="#38bdf8" opacity="0.9"/>
+    <rect x="64" y="118" width="260" height="10" rx="4" fill="#64748b"/>
+    <rect x="64" y="136" width="210" height="10" rx="4" fill="#475569"/>
+    <rect class="cta" x="64" y="164" width="128" height="34" rx="8" fill="#ec4899"/>
+    <text x="86" y="186" fill="#ffffff" font-family="system-ui,sans-serif" font-size="13" font-weight="700">Launch Demo</text>
+  </g>
+  <g class="cursor">
+    <polygon points="0,0 0,20 5,15 11,23 14,21 8,13 15,13" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  </g>
+</svg>
