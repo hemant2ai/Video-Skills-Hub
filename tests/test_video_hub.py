@@ -1,4 +1,4 @@
-"""Unit tests for Video-Skills-Hub sync, format scoring, installer, and SKILL.md customizer."""
+"""Unit tests for Video-Skills-Hub sync, format scoring, installer, and 30 SKILL.md templates."""
 
 from __future__ import annotations
 
@@ -10,17 +10,22 @@ from pathlib import Path
 from install_skills import install_skills
 from skill_customizer import customize_skill, list_skills, resolve_creator_style
 from sync_video_radar import compute_video_score, infer_video_format, sync_video_repos
+from updater import load_skills_catalog
 
 ROOT = Path(__file__).resolve().parents[1]
 
 
 class TestVideoSkillsHub(unittest.TestCase):
-    def test_10_skills_exist_and_customize_with_creator_style(self) -> None:
+    def test_30_skills_exist_and_customize_with_creator_style(self) -> None:
         skills = list_skills()
-        self.assertGreaterEqual(len(skills), 10)
-        for name in skills:
+        self.assertGreaterEqual(len(skills), 30)
+        catalog = load_skills_catalog()
+        self.assertEqual(len(catalog), len(skills))
+
+        for entry in catalog:
+            self.assertTrue(entry["description"], f"Missing description for {entry['id']}")
             rendered = customize_skill(
-                name,
+                entry["id"],
                 niche="AI Coding",
                 platform="YouTube Shorts",
                 duration=30,

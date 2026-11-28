@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Video Skills Hub — Top Video Repos, Visual Comparison &amp; Viral SKILL.md Studio</title>
+  <title>Video Skills Hub — 30+ Video Skills, Visual Comparison &amp; Tutorial</title>
   <style>
     :root {
       --bg: #080b16;
@@ -87,13 +87,13 @@
       padding-bottom: 10px;
     }
     .tab-btn {
-      padding: 8px 16px;
+      padding: 8px 15px;
       border-radius: 10px;
       border: 1px solid var(--border);
       background: var(--surface);
       color: var(--muted);
       font-weight: 600;
-      font-size: 0.91rem;
+      font-size: 0.9rem;
       cursor: pointer;
     }
     .tab-btn.active { background: rgba(236, 72, 153, 0.16); border-color: var(--accent); color: #fff; }
@@ -171,9 +171,9 @@
     .grid-2 { display: grid; grid-template-columns: 1fr 1.2fr; gap: 18px; margin-top: 14px; }
     @media (max-width: 860px) { .grid-2 { grid-template-columns: 1fr; } }
 
-    .preview-grid {
+    .preview-grid, .tutorial-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
       gap: 16px;
       margin-top: 16px;
     }
@@ -185,6 +185,7 @@
       display: flex;
       flex-direction: column;
       gap: 10px;
+      cursor: pointer;
     }
     .preview-card.selected { border-color: var(--accent); box-shadow: 0 0 0 1px rgba(236, 72, 153, 0.35); }
     .preview-card img {
@@ -206,11 +207,7 @@
       align-items: center;
       gap: 16px;
     }
-    .winner-banner img {
-      width: 220px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-    }
+    .winner-banner img { width: 220px; border-radius: 10px; border: 1px solid var(--border); }
 
     .code-box {
       background: var(--bg);
@@ -236,6 +233,7 @@
     .field { margin-bottom: 12px; }
     .field label { display: block; font-size: 0.84rem; font-weight: 600; margin-bottom: 6px; color: #dbeafe; }
     .meta-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; color: var(--muted); font-size: 0.88rem; margin-bottom: 10px; }
+    .step-num { display: inline-flex; width: 26px; height: 26px; border-radius: 50%; background: var(--accent); color: #fff; font-weight: 700; align-items: center; justify-content: center; margin-right: 8px; font-size: 0.85rem; }
   </style>
 </head>
 <body>
@@ -244,7 +242,7 @@
       <div>
         <h1>Video Skills Hub</h1>
         <p class="subtitle">
-          Auto-updated rankings of top open-source video repos, live animated format comparisons, Creator Style Blueprints, and 10 ready-to-install <code>SKILL.md</code> files for Antigravity &amp; Claude Code.
+          Auto-updated top video repos, live animated format previews, Creator Style Blueprints, and <strong>30 ready-to-install <code>SKILL.md</code> templates</strong> for every high-view video niche.
         </p>
       </div>
       <div class="header-actions">
@@ -269,14 +267,15 @@
       </div>
       <div class="kpi-card">
         <div class="kpi-label">Ready SKILL.md Templates</div>
-        <div class="kpi-value">10</div>
+        <div class="kpi-value" id="kpi-skills">30</div>
       </div>
     </section>
 
     <nav class="tabs" aria-label="Views">
       <button type="button" class="tab-btn active" data-tab="leaderboard">🏆 Top Video Repos</button>
       <button type="button" class="tab-btn" data-tab="compare">📊 Visual Format Comparison</button>
-      <button type="button" class="tab-btn" data-tab="studio">🎬 Viral Skill Studio &amp; Creator Replicator</button>
+      <button type="button" class="tab-btn" data-tab="studio">🎬 30-Skill Viral Studio</button>
+      <button type="button" class="tab-btn" data-tab="tutorial">📖 How to Use (Tutorial)</button>
       <button type="button" class="tab-btn" data-tab="suggest">💡 Nominate Repo / Skill</button>
     </nav>
 
@@ -365,26 +364,22 @@
     </section>
 
     <section id="studio-panel" hidden>
-      <p class="subtitle">Pick one of our <strong>10 ready-made <code>SKILL.md</code> skills</strong>, choose a <strong>Creator Style Blueprint</strong> (or type any <code>@username</code>), and install directly into <strong>Antigravity</strong> or <strong>Claude Code</strong>.</p>
+      <p class="subtitle">Browse all <strong>30 ready-made <code>SKILL.md</code> templates</strong> by niche, apply a <strong>Creator Style Blueprint</strong> (or any <code>@username</code>), and download or install directly into <strong>Antigravity</strong> or <strong>Claude Code</strong>.</p>
       <div class="grid-2">
         <div class="card">
           <div class="field">
-            <label for="st-skill">1. Choose Ready-Made Video Skill (10 Templates)</label>
-            <select id="st-skill">
-              <option value="viral-hook-shorts">viral-hook-shorts (Shorts/Reels Retention + Captions)</option>
-              <option value="mrbeast-retention-challenge">mrbeast-retention-challenge (High-Stakes Challenge Pacing)</option>
-              <option value="saas-demo-remotion">saas-demo-remotion (SaaS Launch &amp; UI Motion)</option>
-              <option value="tech-explainer-manim">tech-explainer-manim (3Blue1Brown-Style Explainers)</option>
-              <option value="generative-broll-director">generative-broll-director (AI B-Roll &amp; Shot Prompts)</option>
-              <option value="github-repo-showcase">github-repo-showcase (Turn Any Repo Into Launch Video)</option>
-              <option value="ai-news-60s-brief">ai-news-60s-brief (60-Second AI &amp; Tech News Brief)</option>
-              <option value="podcast-clip-extractor">podcast-clip-extractor (Interview/Podcast Viral Clips)</option>
-              <option value="before-after-transformation">before-after-transformation (Split-Screen Before/After)</option>
-              <option value="multilingual-avatar-dub">multilingual-avatar-dub (Multilingual Avatar &amp; Dubbing)</option>
+            <label for="st-cat">1. Filter by Video Niche / Category</label>
+            <select id="st-cat">
+              <option value="all">All Categories (30 Skills)</option>
             </select>
           </div>
           <div class="field">
-            <label for="st-creator">2. Creator Style Blueprint (Replicate Pacing &amp; Structure)</label>
+            <label for="st-skill">2. Choose Video Skill Template</label>
+            <select id="st-skill"></select>
+            <div id="st-skill-desc" class="sub-text"></div>
+          </div>
+          <div class="field">
+            <label for="st-creator">3. Creator Style Blueprint (Replicate Pacing &amp; Structure)</label>
             <select id="st-creator">
               <option value="fireship">Fireship-Style (100-Second Fast Tech Breakdown)</option>
               <option value="mrbeast">MrBeast-Style (High-Stakes Fast-Cut Retention)</option>
@@ -399,11 +394,11 @@
             <input type="text" id="st-custom-creator" placeholder="e.g. @mkbhd or @veritasium" />
           </div>
           <div class="field">
-            <label for="st-niche">3. Your Topic / Product / Niche</label>
+            <label for="st-niche">4. Your Topic / Product / Niche</label>
             <input type="text" id="st-niche" value="AI Developer Tools &amp; Career Guides" />
           </div>
           <div class="field">
-            <label for="st-platform">4. Target Platform</label>
+            <label for="st-platform">5. Target Platform</label>
             <select id="st-platform">
               <option>YouTube Shorts (9:16)</option>
               <option>Instagram Reels (9:16)</option>
@@ -412,11 +407,11 @@
             </select>
           </div>
           <div class="field">
-            <label for="st-duration">5. Target Duration (seconds)</label>
+            <label for="st-duration">6. Target Duration (seconds)</label>
             <input type="number" id="st-duration" min="15" max="300" value="45" />
           </div>
           <div class="field">
-            <label for="st-hook">6. Viral Hook Style</label>
+            <label for="st-hook">7. Viral Hook Style</label>
             <select id="st-hook">
               <option>Contrarian / Myth-Busting ("Stop doing X...")</option>
               <option>Curiosity Gap ("Here is what 99% miss...")</option>
@@ -440,13 +435,50 @@
             <strong style="font-size: 0.9rem;">⚡ 1-Command Install into Antigravity or Claude Code</strong>
             <div class="code-box" style="margin-top: 8px; max-height: none;">git clone https://github.com/hemant2ai/Video-Skills-Hub.git
 cd Video-Skills-Hub
-# Install all 10 skills into Antigravity (~/.gemini/antigravity/skills):
+# Install all 30 skills into Antigravity (~/.gemini/antigravity/skills):
 python install_skills.py --target antigravity
 # Or into Claude Code (~/.claude/skills):
 python install_skills.py --target claude
 # Or both at once:
 python install_skills.py --target all</div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tutorial-panel" hidden>
+      <div class="card">
+        <h2 style="margin: 0 0 8px;">📖 Complete Tutorial: How to Use Video Skills Hub</h2>
+        <p class="subtitle">Whether you're a content creator using the browser or a developer using Antigravity / Claude Code, follow these 4 steps to turn any idea into a high-retention video.</p>
+      </div>
+
+      <div class="tutorial-grid">
+        <div class="card">
+          <h3 style="margin-top: 0;"><span class="step-num">1</span>Pick the Right Format</h3>
+          <p class="sub-text" style="font-size: 0.88rem; max-width: none;">
+            Open the <strong>📊 Visual Format Comparison</strong> tab and select your goal. Want daily Shorts at $0? Choose <strong>FFmpeg + Captions</strong>. Launching a SaaS or GitHub repo? Choose <strong>Remotion / Hyperframes</strong>. Teaching coding/AI? Choose <strong>Manim</strong>.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3 style="margin-top: 0;"><span class="step-num">2</span>Customize Your SKILL.md</h3>
+          <p class="sub-text" style="font-size: 0.88rem; max-width: none;">
+            Open the <strong>🎬 30-Skill Viral Studio</strong> tab, filter by category (Tech, Finance, UGC, Gaming, Faceless, etc.), pick a <strong>Creator Style Blueprint</strong> (e.g. Fireship, MrBeast, or your own <code>@handle</code>), and click <strong>Download SKILL.md</strong>.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3 style="margin-top: 0;"><span class="step-num">3</span>Install into Antigravity or Claude</h3>
+          <div class="code-box" style="max-height: none;">git clone https://github.com/hemant2ai/Video-Skills-Hub.git
+cd Video-Skills-Hub
+python install_skills.py --target all</div>
+          <p class="sub-text" style="font-size: 0.84rem; margin-top: 8px;">Copies all 30 skills to <code>~/.gemini/antigravity/skills/</code> and <code>~/.claude/skills/</code> automatically.</p>
+        </div>
+
+        <div class="card">
+          <h3 style="margin-top: 0;"><span class="step-num">4</span>Run Your First Video Prompt</h3>
+          <div class="code-box" style="max-height: none;">"Use the viral-hook-shorts skill to write a 45-second YouTube Shorts script, shot list, caption timestamps, and FFmpeg assembly commands about my GitHub repo."</div>
+          <p class="sub-text" style="font-size: 0.84rem; margin-top: 8px;">Your AI agent immediately follows the exact pacing, safe-zone caption rules, and audio ducking specs.</p>
         </div>
       </div>
     </section>
@@ -484,21 +516,9 @@ python install_skills.py --target all</div>
       hormozi: "Hormozi-Style (Bold Captions + Direct Value) — Direct punchy sentences, high-contrast centered kinetic captions, zero filler words."
     };
 
-    const SKILL_TEMPLATES = {
-      "viral-hook-shorts": `---\nname: viral-hook-shorts\ndescription: Produce high-retention vertical Shorts/Reels using a 3-second hook, pattern interrupts every 3-5s, and dynamic captions.\n---\n\n# Viral Hook Shorts Skill\n- **Niche:** {{NICHE}}\n- **Platform:** {{PLATFORM}}\n- **Duration:** {{DURATION}}s\n- **Hook Style:** {{HOOK_STYLE}}\n- **Creator Style Blueprint:** {{CREATOR_STYLE}}\n\n1. **0-3s Hook:** Open mid-action with <=12 spoken words + 3-word bold on-screen headline.\n2. **Retention Beats:** Add a visual cut, zoom punch, or SFX riser every 3-5 seconds.\n3. **Captions & Audio:** Burn high-contrast captions in upper-middle safe zone; normalize voice to -14 LUFS.\n4. **Loop Ending:** Close with an open curiosity loop back to frame 1.`,
-      "mrbeast-retention-challenge": `---\nname: mrbeast-retention-challenge\ndescription: Structure high-stakes challenge or experiment videos with an immediate premise hook, escalating milestones, and zero dead-air pacing.\n---\n\n# High-Stakes Retention Challenge Skill\n- **Challenge / Niche:** {{NICHE}}\n- **Platform:** {{PLATFORM}}\n- **Duration:** {{DURATION}}s\n- **Hook Style:** {{HOOK_STYLE}}\n- **Creator Style Blueprint:** {{CREATOR_STYLE}}\n\n1. **0-5s Immediate Premise & Stakes:** State the challenge & constraint in frame 1 before any backstory.\n2. **Escalation Ladder:** Split into 3 checkpoints (25% -> 50% -> Final Boss) with rising tempo.\n3. **Payoff Without Outro Bloat:** Deliver climax in the final 10% and cut cleanly.`,
-      "saas-demo-remotion": `---\nname: saas-demo-remotion\ndescription: Generate crisp programmatic SaaS product launch videos and kinetic UI motion using Remotion/React.\n---\n\n# SaaS Demo (Code-to-Video) Skill\n- **Product / Niche:** {{NICHE}}\n- **Platform:** {{PLATFORM}}\n- **Duration:** {{DURATION}}s\n- **Hook Style:** {{HOOK_STYLE}}\n- **Creator Style Blueprint:** {{CREATOR_STYLE}}\n\n1. **0-4s:** Kinetic problem headline using spring() physics.\n2. **4-20s:** 3D-tilted UI reveal with animated cursor + zoomed feature highlight.\n3. **20-{{DURATION}}s:** Before/After metrics + GitHub repo/URL CTA.`,
-      "tech-explainer-manim": `---\nname: tech-explainer-manim\ndescription: Create 3Blue1Brown-style technical and AI architecture explainer animations using Manim Python scenes.\n---\n\n# Tech & AI Explainer (Manim) Skill\n- **Topic / Niche:** {{NICHE}}\n- **Platform:** {{PLATFORM}}\n- **Duration:** {{DURATION}}s\n- **Hook Style:** {{HOOK_STYLE}}\n- **Creator Style Blueprint:** {{CREATOR_STYLE}}\n\n1. Open with a visual intuition question — never dump equations at second 0.\n2. Layer complexity in 3 steps: Analogy -> Visual Flow -> Exact Mechanism.\n3. Use consistent color coding (Input=Blue, Transform=Amber, Output=Green) and smooth transforms.`,
-      "generative-broll-director": `---\nname: generative-broll-director\ndescription: Direct multi-shot generative AI videos with consistent lighting, camera motion, and reference frames.\n---\n\n# Generative AI Video Director Skill\n- **Story / Niche:** {{NICHE}}\n- **Platform:** {{PLATFORM}}\n- **Duration:** {{DURATION}}s\n- **Hook Style:** {{HOOK_STYLE}}\n- **Creator Style Blueprint:** {{CREATOR_STYLE}}\n\n1. Format each 5-10s prompt as: [Subject + Action] + [Lighting] + [Camera Motion] + [Audio Cue].\n2. Reuse 1-3 reference images for character/product continuity across cuts.\n3. Overlay crisp titles & captions in post (FFmpeg/Remotion) rather than inside diffusion frames.`,
-      "github-repo-showcase": `---\nname: github-repo-showcase\ndescription: Turn any GitHub repo README and demo into a 45-second viral launch video.\n---\n\n# GitHub Repo Launch Video Skill\n- **Repo / Niche:** {{NICHE}}\n- **Platform:** {{PLATFORM}}\n- **Duration:** {{DURATION}}s\n- **Hook Style:** {{HOOK_STYLE}}\n- **Creator Style Blueprint:** {{CREATOR_STYLE}}\n\n1. **0-4s:** Show the exact developer pain point.\n2. **4-14s:** 1-command terminal install & instant live output.\n3. **14-32s:** Rapid zoom cuts of 2-3 killer UI/CLI features.\n4. **32-{{DURATION}}s:** Test pass badge + GitHub URL star CTA.`,
-      "ai-news-60s-brief": `---\nname: ai-news-60s-brief\ndescription: Turn breaking AI releases and tech launches into crisp 60-second news briefings.\n---\n\n# 60-Second AI & Tech News Brief Skill\n- **Beat / Niche:** {{NICHE}}\n- **Platform:** {{PLATFORM}}\n- **Duration:** {{DURATION}}s\n- **Hook Style:** {{HOOK_STYLE}}\n- **Creator Style Blueprint:** {{CREATOR_STYLE}}\n\n1. **0-4s:** Show exact headline/screenshot + 1-sentence impact hook.\n2. **4-20s:** 3 rapid visual bullets (benchmarks or key change).\n3. **20-{{DURATION}}s:** Live demo + where to try it CTA.`,
-      "podcast-clip-extractor": `---\nname: podcast-clip-extractor\ndescription: Extract high-retention 30-60s vertical highlight clips from interviews/podcasts with kinetic captions.\n---\n\n# Podcast & Interview Viral Clip Skill\n- **Topic / Niche:** {{NICHE}}\n- **Platform:** {{PLATFORM}}\n- **Duration:** {{DURATION}}s\n- **Hook Style:** {{HOOK_STYLE}}\n- **Creator Style Blueprint:** {{CREATOR_STYLE}}\n\n1. Slice out filler openings; start on a counter-intuitive or high-value statement.\n2. Crop to 9:16 active speaker framing with highlighted power-word subtitles.`,
-      "before-after-transformation": `---\nname: before-after-transformation\ndescription: Create split-screen or wipe Before-vs-After transformation videos for UI redesigns and code refactors.\n---\n\n# Before & After Transformation Skill\n- **Project / Niche:** {{NICHE}}\n- **Platform:** {{PLATFORM}}\n- **Duration:** {{DURATION}}s\n- **Hook Style:** {{HOOK_STYLE}}\n- **Creator Style Blueprint:** {{CREATOR_STYLE}}\n\n1. **0-5s:** Freeze on the slow/messy BEFORE state.\n2. **5-12s:** Animated wipe reveal to the clean AFTER result.\n3. **12-{{DURATION}}s:** Highlight 3 concrete upgrades + link CTA.`,
-      "multilingual-avatar-dub": `---\nname: multilingual-avatar-dub\ndescription: Localize tutorials into multiple languages using avatar lip-sync and culturally adapted hooks.\n---\n\n# Multilingual Avatar & Dubbing Skill\n- **Topic / Niche:** {{NICHE}}\n- **Platform:** {{PLATFORM}}\n- **Duration:** {{DURATION}}s\n- **Hook Style:** {{HOOK_STYLE}}\n- **Creator Style Blueprint:** {{CREATOR_STYLE}}\n\n1. Rewrite the first 3-second hook for local idioms rather than literal translation.\n2. Match TTS rate (0.95x-1.10x) before lip-sync and re-render localized on-screen text.`
-    };
-
     let allRepos = [];
     let allFormats = [];
+    let allSkills = [];
 
     function fmtNum(n) { return Number(n || 0).toLocaleString(); }
 
@@ -514,6 +534,7 @@ python install_skills.py --target all</div>
       document.getElementById("leaderboard-panel").hidden = tab !== "leaderboard";
       document.getElementById("compare-panel").hidden = tab !== "compare";
       document.getElementById("studio-panel").hidden = tab !== "studio";
+      document.getElementById("tutorial-panel").hidden = tab !== "tutorial";
       document.getElementById("suggest-panel").hidden = tab !== "suggest";
     }
 
@@ -522,6 +543,7 @@ python install_skills.py --target all</div>
       const payload = await resp.json();
       allRepos = payload.repos || [];
       allFormats = payload.formats || [];
+      allSkills = payload.skills || [];
       if (payload.as_of_date) {
         document.getElementById("last-updated").textContent = `Last synced: ${payload.as_of_date}`;
       }
@@ -536,9 +558,32 @@ python install_skills.py --target all</div>
       const langSel = document.getElementById("lang-filter");
       langs.forEach(l => { const o = document.createElement("option"); o.value = l; o.textContent = l; langSel.appendChild(o); });
 
+      const skillCats = [...new Set(allSkills.map(s => s.category).filter(Boolean))].sort();
+      const stCatSel = document.getElementById("st-cat");
+      stCatSel.options[0].textContent = `All Categories (${allSkills.length} Skills)`;
+      skillCats.forEach(c => { const o = document.createElement("option"); o.value = c; o.textContent = c; stCatSel.appendChild(o); });
+
       document.getElementById("kpi-total").textContent = String(allRepos.length);
       document.getElementById("kpi-trending").textContent = String(allRepos.filter(r => r.tier === "Trending Rocket").length);
       document.getElementById("kpi-formats").textContent = String(allFormats.length || 6);
+      document.getElementById("kpi-skills").textContent = String(allSkills.length);
+      populateSkillDropdown();
+    }
+
+    function populateSkillDropdown() {
+      const cat = document.getElementById("st-cat").value;
+      const sel = document.getElementById("st-skill");
+      const prev = sel.value;
+      sel.innerHTML = "";
+      const list = cat === "all" ? allSkills : allSkills.filter(s => s.category === cat);
+      list.forEach(s => {
+        const o = document.createElement("option");
+        o.value = s.id;
+        o.textContent = `${s.id} (${s.category})`;
+        sel.appendChild(o);
+      });
+      if (list.some(s => s.id === prev)) sel.value = prev;
+      renderSkillStudio();
     }
 
     function renderLeaderboard() {
@@ -672,7 +717,10 @@ python install_skills.py --target all</div>
     }
 
     function renderSkillStudio() {
-      const skill = document.getElementById("st-skill").value;
+      const skillId = document.getElementById("st-skill").value;
+      const skillObj = allSkills.find(s => s.id === skillId);
+      document.getElementById("st-skill-desc").textContent = skillObj ? skillObj.description : "";
+
       const creatorVal = document.getElementById("st-creator").value;
       document.getElementById("custom-creator-wrap").hidden = creatorVal !== "custom";
       const customCreator = document.getElementById("st-custom-creator").value.trim() || "@creator";
@@ -685,13 +733,15 @@ python install_skills.py --target all</div>
       const duration = document.getElementById("st-duration").value || "45";
       const hook = document.getElementById("st-hook").value;
 
-      const tpl = SKILL_TEMPLATES[skill] || "";
-      const out = tpl
+      let out = (skillObj ? skillObj.template : "")
         .replaceAll("{{NICHE}}", niche)
         .replaceAll("{{PLATFORM}}", platform)
         .replaceAll("{{DURATION}}", duration)
         .replaceAll("{{HOOK_STYLE}}", hook)
         .replaceAll("{{CREATOR_STYLE}}", creatorStyle);
+      if (skillObj && !skillObj.template.includes("{{CREATOR_STYLE}}")) {
+        out += `\n## Creator Style Blueprint\n- **Reference Style:** ${creatorStyle}\n`;
+      }
       document.getElementById("skill-preview").textContent = out;
     }
 
@@ -700,7 +750,6 @@ python install_skills.py --target all</div>
       populate();
       renderLeaderboard();
       renderComparison();
-      renderSkillStudio();
 
       document.querySelectorAll(".tab-btn").forEach(b => b.addEventListener("click", () => switchTab(b.dataset.tab)));
       document.getElementById("jump-studio-btn").addEventListener("click", () => switchTab("studio"));
@@ -710,6 +759,7 @@ python install_skills.py --target all</div>
         document.getElementById(id).addEventListener("change", renderLeaderboard);
       });
       document.getElementById("goal-select").addEventListener("change", renderComparison);
+      document.getElementById("st-cat").addEventListener("change", populateSkillDropdown);
       ["st-skill", "st-creator", "st-custom-creator", "st-niche", "st-platform", "st-duration", "st-hook"].forEach(id => {
         document.getElementById(id).addEventListener("input", renderSkillStudio);
         document.getElementById(id).addEventListener("change", renderSkillStudio);

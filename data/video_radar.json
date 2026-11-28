@@ -1,7 +1,8 @@
 {
-  "generated_at": "2026-11-28T11:00:48.547338+00:00",
+  "generated_at": "2026-11-28T11:08:41.453588+00:00",
   "as_of_date": "2026-11-28",
   "total": 99,
+  "total_skills": 30,
   "formats": [
     {
       "id": "hyperframes-web",
@@ -80,6 +81,218 @@
       "learning_curve": "Low-Medium",
       "strengths": "Adds human presence and eye contact without filming every take.",
       "tradeoffs": "Can look uncanny if lighting or audio cadence is mismatched."
+    }
+  ],
+  "skills": [
+    {
+      "id": "ai-news-60s-brief",
+      "name": "ai-news-60s-brief",
+      "category": "General & Viral",
+      "description": "Turn breaking AI releases, GitHub launches, and tech news into crisp 60-second news briefings with headline cards and live B-roll.",
+      "template": "---\nname: ai-news-60s-brief\ndescription: Turn breaking AI releases, GitHub launches, and tech news into crisp 60-second news briefings with headline cards and live B-roll.\n---\n\n# 60-Second AI & Tech News Brief Skill\n\n## Target Configuration\n- **Niche / Beat:** {{NICHE}}\n- **Target Platform:** {{PLATFORM}}\n- **Target Duration:** {{DURATION}} seconds\n- **Hook Style:** {{HOOK_STYLE}}\n- **Creator Style Blueprint:** {{CREATOR_STYLE}}\n\n## Storyboard Format\n\n1. **0–4s Breaking Headline:** Show the exact release title/screenshot + 1-sentence impact hook.\n2. **4–20s What Actually Changed:** 3 rapid bullet visuals (numbers, benchmarks, or live screen capture).\n3. **20–45s Real Demo / Proof:** Show the tool running live or side-by-side comparison.\n4. **45–{{DURATION}}s Who Wins & Link CTA:** Summarize who should try it today and where to get the link.\n"
+    },
+    {
+      "id": "ai-tool-review-versus",
+      "name": "ai-tool-review-versus",
+      "category": "Tech & Tutorials",
+      "description": "Produce high-search-view \"Tool A vs Tool B\" comparison videos with side-by-side tests, pricing verdict, and clear winner scorecard.",
+      "template": "---\nname: ai-tool-review-versus\ncategory: Tech & Tutorials\ndescription: Produce high-search-view \"Tool A vs Tool B\" comparison videos with side-by-side tests, pricing verdict, and clear winner scorecard.\n---\n\n# AI Tool Review & Versus Comparison Skill\n\n## Target Configuration\n- **Tools / Niche:** {{NICHE}}\n- **Target Platform:** {{PLATFORM}}\n- **Target Duration:** {{DURATION}} seconds\n- **Hook Style:** {{HOOK_STYLE}}\n- **Creator Style Blueprint:** {{CREATOR_STYLE}}\n\n## Production Workflow\n\n1. **0–5s Contender Face-Off:** Put both logos/UIs side-by-side with the core question (\"Which actually wins?\").\n2. **3 Identical Stress Tests:** Run both tools on the exact same prompt/task (`Speed`, `Quality`, `Cost`) with a split-screen timer.\n3. **Clear Scorecard Verdict:** Declare who should pick Tool A vs Tool B instead of sitting on the fence.\n"
+    },
+    {
+      "id": "before-after-transformation",
+      "name": "before-after-transformation",
+      "category": "General & Viral",
+      "description": "Create high-contrast Before-vs-After split-screen or wipe transition videos for UI redesigns, code refactors, and AI workflows.",
+      "template": "---\nname: before-after-transformation\ndescription: Create high-contrast Before-vs-After split-screen or wipe transition videos for UI redesigns, code refactors, and AI workflows.\n---\n\n# Before & After Transformation Skill\n\n## Target Configuration\n- **Niche / Project:** {{NICHE}}\n- **Target Platform:** {{PLATFORM}}\n- **Target Duration:** {{DURATION}} seconds\n- **Hook Style:** {{HOOK_STYLE}}\n- **Creator Style Blueprint:** {{CREATOR_STYLE}}\n\n## Production Workflow\n\n1. **0–5s Show the Ugly / Slow \"Before\":** Freeze or glitch-highlight the messy spreadsheet, slow terminal, or dated UI (`BEFORE` pill top-left).\n2. **5–12s Animated Wipe / Split Transition:** Swipe reveal into the clean `AFTER` result with subtle whoosh SFX.\n3. **12–{{DURATION}}s Breakdown:** Point to the 3 concrete changes that made the difference + end with a link/repo CTA.\n"
+    },
+    {
+      "id": "book-summary-visual",
+      "name": "book-summary-visual",
+      "category": "Education & Explainers",
+      "description": "Distill non-fiction books into 60-second animated sketch/card summaries with 3 actionable rules.",
+      "template": "---\nname: book-summary-visual\ncategory: Education & Explainers\ndescription: Distill non-fiction books into 60-second animated sketch/card summaries with 3 actionable rules.\n---\n\n# Visual Book Summary Skill\n\n## Target Configuration\n- **Book / Niche:** {{NICHE}}\n- **Target Platform:** {{PLATFORM}}\n- **Target Duration:** {{DURATION}} seconds\n- **Hook Style:** {{HOOK_STYLE}}\n- **Creator Style Blueprint:** {{CREATOR_STYLE}}\n\n## Production Workflow\n\n1. **0–4s Bold Thesis:** State the single core idea of the book + hold/show the cover.\n2. **3 Visual Cards:** Present 3 numbered mental models using clean icons and simple diagrams (`1-line per card`).\n3. **Actionable Takeaway:** End with one concrete habit viewers can apply today.\n"
+    },
+    {
+      "id": "career-resume-roast-fix",
+      "name": "career-resume-roast-fix",
+      "category": "Business & Career",
+      "description": "Create viral resume, portfolio, and LinkedIn profile teardown & fix videos for job-seekers.",
+      "template": "---\nname: career-resume-roast-fix\ncategory: Business & Career\ndescription: Create viral resume, portfolio, and LinkedIn profile teardown & fix videos for job-seekers.\n---\n\n# Career & Resume Teardown Skill\n\n## Target Configuration\n- **Target Role / Niche:** {{NICHE}}\n- **Target Platform:** {{PLATFORM}}\n- **Target Duration:** {{DURATION}} seconds\n- **Hook Style:** {{HOOK_STYLE}}\n- **Creator Style Blueprint:** {{CREATOR_STYLE}}\n\n## Production Workflow\n\n1. **0–4s Real Mistake Zoom:** Zoom onto a real red-pen mistake on a blurred/anonymized resume (\"Recruiters reject this in 6 seconds\").\n2. **Side-by-Side Rewrite:** Cross out weak generic bullets (`\"Worked on X\"`) and animate in quantified impact bullets (`\"Reduced latency 40%\"`).\n3. **Free Resource CTA:** Direct viewers to your GitHub template/guide link.\n"
+    },
+    {
+      "id": "coding-bug-storytime",
+      "name": "coding-bug-storytime",
+      "category": "Tech & Tutorials",
+      "description": "Turn real debugging disasters, outages, and 1-line coding bugs into gripping developer storytime videos.",
+      "template": "---\nname: coding-bug-storytime\ncategory: Tech & Tutorials\ndescription: Turn real debugging disasters, outages, and 1-line coding bugs into gripping developer storytime videos.\n---\n\n# Developer Bug Storytime Skill\n\n## Target Configuration\n- **Incident / Niche:** {{NICHE}}\n- **Target Platform:** {{PLATFORM}}\n- **Target Duration:** {{DURATION}} seconds\n- **Hook Style:** {{HOOK_STYLE}}\n- **Creator Style Blueprint:** {{CREATOR_STYLE}}\n\n## Production Workflow\n\n1. **0–4s Disaster Hook:** Open with the consequence (\"One missing `await` cost $50k...\").\n2. **4–30s Investigation Trail:** Show simplified log/code snippets with red/green highlights as clues unfold.\n3. **Fix & Lesson:** Reveal the exact 1-line fix and the engineering rule viewers remember forever.\n"
+    },
+    {
+      "id": "cooking-60s-overhead-recipe",
+      "name": "cooking-60s-overhead-recipe",
+      "category": "Gaming & Lifestyle",
+      "description": "Produce snappy ASMR overhead recipe videos with ingredient popups, sizzle audio peaks, and final money-shot reveal.",
+      "template": "---\nname: cooking-60s-overhead-recipe\ncategory: Gaming & Lifestyle\ndescription: Produce snappy ASMR overhead recipe videos with ingredient popups, sizzle audio peaks, and final money-shot reveal.\n---\n\n# 60-Second Overhead Recipe Skill\n\n## Target Configuration\n- **Cuisine / Niche:** {{NICHE}}\n- **Target Platform:** {{PLATFORM}}\n- **Target Duration:** {{DURATION}} seconds\n- **Hook Style:** {{HOOK_STYLE}}\n- **Creator Style Blueprint:** {{CREATOR_STYLE}}\n\n## Production Workflow\n\n1. **0–3s Final Bite / Cheese Pull:** Open on the finished dish fork/bite shot before step 1.\n2. **ASMR Chop & Sizzle Cuts:** Boost crisp foley sounds (knife, sizzle, pour) and cut each ingredient add to `0.8s–1.5s`.\n3. **Ingredient Popups:** Display clean macro/ingredient text pills without cluttering the pan center.\n"
+    },
+    {
+      "id": "ecommerce-product-ugc-ad",
+      "name": "ecommerce-product-ugc-ad",
+      "category": "E-Commerce & UGC",
+      "description": "Script and assemble 30-second UGC problem-agitate-solve product ads optimized for Reels, TikTok, and Meta Ads.",
+      "template": "---\nname: ecommerce-product-ugc-ad\ncategory: E-Commerce & UGC\ndescription: Script and assemble 30-second UGC problem-agitate-solve product ads optimized for Reels, TikTok, and Meta Ads.\n---\n\n# E-Commerce UGC Product Ad Skill\n\n## Target Configuration\n- **Product / Niche:** {{NICHE}}\n- **Target Platform:** {{PLATFORM}}\n- **Target Duration:** {{DURATION}} seconds\n- **Hook Style:** {{HOOK_STYLE}}\n- **Creator Style Blueprint:** {{CREATOR_STYLE}}\n\n## Production Workflow\n\n1. **0–3s Visual Problem Hook:** Show the everyday annoyance up close (`\"Stop wasting money on...\"`).\n2. **3–18s Tactile Product Demo:** Show the product solving the problem in real-time within 2 seconds of unboxing/use.\n3. **18–{{DURATION}}s Social Proof + Offer CTA:** Overlay 5-star review quote + direct link/code callout.\n"
+    },
+    {
+      "id": "faceless-facts-top5",
+      "name": "faceless-facts-top5",
+      "category": "Faceless & Viral Shorts",
+      "description": "Generate high-retention \"Top 5...\" countdown faceless listicle videos with escalating curiosity and fast B-roll swaps.",
+      "template": "---\nname: faceless-facts-top5\ncategory: Faceless & Viral Shorts\ndescription: Generate high-retention \"Top 5...\" countdown faceless listicle videos with escalating curiosity and fast B-roll swaps.\n---\n\n# Faceless Top-5 Countdown Skill\n\n## Target Configuration\n- **Topic / Niche:** {{NICHE}}\n- **Target Platform:** {{PLATFORM}}\n- **Target Duration:** {{DURATION}} seconds\n- **Hook Style:** {{HOOK_STYLE}}\n- **Creator Style Blueprint:** {{CREATOR_STYLE}}\n\n## Production Workflow\n\n1. **0–3s Promise Hook:** `\"5 insane [X] you didn't know existed — #1 breaks everything.\"`\n2. **Countdown Pacing (#5 -> #1):** Spend `4–7s` on items `#5–#2` and save the strongest visual shock for `#1`.\n3. **Zero Static Frames:** Keep slow Ken Burns pan (`zoompan` in FFmpeg) + dynamic word captions on every clip.\n"
+    },
+    {
+      "id": "finance-compound-visualizer",
+      "name": "finance-compound-visualizer",
+      "category": "Business & Career",
+      "description": "Explain investing, compound math, salaries, and SaaS economics using animated growth curves and dollar counters.",
+      "template": "---\nname: finance-compound-visualizer\ncategory: Business & Career\ndescription: Explain investing, compound math, salaries, and SaaS economics using animated growth curves and dollar counters.\n---\n\n# Finance & Compound Math Visualizer Skill\n\n## Target Configuration\n- **Topic / Niche:** {{NICHE}}\n- **Target Platform:** {{PLATFORM}}\n- **Target Duration:** {{DURATION}} seconds\n- **Hook Style:** {{HOOK_STYLE}}\n- **Creator Style Blueprint:** {{CREATOR_STYLE}}\n\n## Production Workflow\n\n1. **0–4s Concrete Dollar Hook:** Lead with an exact number comparison (`\"$100/mo at 22 vs 32\"`).\n2. **Animated Curve Chart:** Draw exponential vs linear comparison lines synchronized to narration.\n3. **Rule of Thumb Summary:** End with a 1-sentence actionable rule + disclaimer.\n"
+    },
+    {
+      "id": "fitness-form-breakdown",
+      "name": "fitness-form-breakdown",
+      "category": "Gaming & Lifestyle",
+      "description": "Create high-save \"Wrong vs Right\" exercise form correction videos with joint angle overlays and set/rep badges.",
+      "template": "---\nname: fitness-form-breakdown\ncategory: Gaming & Lifestyle\ndescription: Create high-save \"Wrong vs Right\" exercise form correction videos with joint angle overlays and set/rep badges.\n---\n\n# Fitness Form Breakdown Skill\n\n## Target Configuration\n- **Movement / Niche:** {{NICHE}}\n- **Target Platform:** {{PLATFORM}}\n- **Target Duration:** {{DURATION}} seconds\n- **Hook Style:** {{HOOK_STYLE}}\n- **Creator Style Blueprint:** {{CREATOR_STYLE}}\n\n## Production Workflow\n\n1. **0–3s Red X Mistake Callout:** Show the common form mistake with a red outline/X (`\"Stop doing this!\"`).\n2. **Green Check Fix + Angle Lines:** Draw clean posture/bar-path lines showing the corrected rep.\n3. **Saveable Rep Card:** Display sets/reps/muscle-target pill so viewers bookmark & save the video.\n"
+    },
+    {
+      "id": "founder-build-in-public",
+      "name": "founder-build-in-public",
+      "category": "Business & Career",
+      "description": "Document solo-founder \"Day X of building...\" updates with authentic metrics, setbacks, and ship logs.",
+      "template": "---\nname: founder-build-in-public\ncategory: Business & Career\ndescription: Document solo-founder \"Day X of building...\" updates with authentic metrics, setbacks, and ship logs.\n---\n\n# Build-in-Public Founder Log Skill\n\n## Target Configuration\n- **Product / Niche:** {{NICHE}}\n- **Target Platform:** {{PLATFORM}}\n- **Target Duration:** {{DURATION}} seconds\n- **Hook Style:** {{HOOK_STYLE}}\n- **Creator Style Blueprint:** {{CREATOR_STYLE}}\n\n## Production Workflow\n\n1. **0–3s Day & Metric Stamp:** Open with `\"Day 14 building X — 0 to 500 users\"` + raw workspace shot.\n2. **Real Struggle + Ship:** Show 1 honest problem you hit today and the exact feature you shipped to solve it.\n3. **Open Feedback Ask:** Invite viewers to test or comment feature ideas.\n"
+    },
+    {
+      "id": "gaming-highlight-montage",
+      "name": "gaming-highlight-montage",
+      "category": "Gaming & Lifestyle",
+      "description": "Build beat-synced gaming clutch montages with velocity speed ramps, kill-feed zoom, and impact SFX.",
+      "template": "---\nname: gaming-highlight-montage\ncategory: Gaming & Lifestyle\ndescription: Build beat-synced gaming clutch montages with velocity speed ramps, kill-feed zoom, and impact SFX.\n---\n\n# Beat-Synced Gaming Highlight Montage Skill\n\n## Target Configuration\n- **Game / Niche:** {{NICHE}}\n- **Target Platform:** {{PLATFORM}}\n- **Target Duration:** {{DURATION}} seconds\n- **Hook Style:** {{HOOK_STYLE}}\n- **Creator Style Blueprint:** {{CREATOR_STYLE}}\n\n## Production Workflow\n\n1. **0–2s Best Frame Tease:** Start on the clutch moment or `1v4` badge before resetting to setup.\n2. **Audio Beat Mapping:** Snap every kill/clutch cut directly onto kick/snare transients (`ffmpeg` / timeline markers).\n3. **Speed Ramps & Hit SFX:** Ramp `2.0x -> 0.4x` right at the decisive shot with a crisp bass hit.\n"
+    },
+    {
+      "id": "generative-broll-director",
+      "name": "generative-broll-director",
+      "category": "General & Viral",
+      "description": "Direct multi-shot generative AI videos (Gemini Omni Flash, Open-Sora, Wan) with cohesive lighting, camera movement, and first/last frame continuity.",
+      "template": "---\nname: generative-broll-director\ndescription: Direct multi-shot generative AI videos (Gemini Omni Flash, Open-Sora, Wan) with cohesive lighting, camera movement, and first/last frame continuity.\n---\n\n# Generative AI Video Director Skill\n\n## Target Configuration\n- **Story / Niche:** {{NICHE}}\n- **Target Platform:** {{PLATFORM}}\n- **Target Duration:** {{DURATION}} seconds\n- **Hook Style:** {{HOOK_STYLE}}\n\n## Shot-Design Rules\n\n1. **Structured Prompt Formula (Per 5–10s Clip):**\n   - `[Subject + Action] + [Environment & Lighting] + [Camera Motion: dolly/pan/macro] + [Audio/SFX Cue] + [Aspect Ratio]`.\n2. **Continuity Across Cuts:**\n   - Reuse 1–3 reference character/product images or pass first-and-last keyframe anchors so colors, outfits, and lighting stay consistent across shots.\n   - Avoid packing 4 actions into a single clip — keep 1 clear camera beat per shot and stitch in FFmpeg.\n3. **Hybrid Polish:**\n   - Never rely on generative video for crisp small UI text; overlay titles, captions, and charts cleanly in post (FFmpeg / Remotion).\n"
+    },
+    {
+      "id": "github-repo-showcase",
+      "name": "github-repo-showcase",
+      "category": "General & Viral",
+      "description": "Turn any GitHub repository README and live demo into a 45-second viral launch video for X, LinkedIn, and YouTube Shorts.",
+      "template": "---\nname: github-repo-showcase\ndescription: Turn any GitHub repository README and live demo into a 45-second viral launch video for X, LinkedIn, and YouTube Shorts.\n---\n\n# GitHub Repo Launch Video Skill\n\n## Target Configuration\n- **Repo / Niche:** {{NICHE}}\n- **Target Platform:** {{PLATFORM}}\n- **Target Duration:** {{DURATION}} seconds\n- **Hook Style:** {{HOOK_STYLE}}\n\n## 45-Second Storyboard\n\n1. **0–4s (The Problem Hook):** Show the exact pain point developers hate in 1 punchy visual (`{{HOOK_STYLE}}`).\n2. **4–12s (The 1-Command Solution):** Terminal typing animation showing install/run + instant output.\n3. **12–28s (Live UI / Results):** Fast zoom cuts across 2–3 killer features (no boring scrolling!).\n4. **28–38s (Proof & Architecture):** Show test pass output, speed metrics, or simple architecture flow.\n5. **38–{{DURATION}}s (Call to Action):** Display `github.com/<owner>/<repo>` + \"Star & Try it today\" end card.\n"
+    },
+    {
+      "id": "history-timeline-documentary",
+      "name": "history-timeline-documentary",
+      "category": "Education & Explainers",
+      "description": "Build Vox / Johnny Harris-style animated map, newspaper-cutout, and timeline mini-documentary videos.",
+      "template": "---\nname: history-timeline-documentary\ncategory: Education & Explainers\ndescription: Build Vox / Johnny Harris-style animated map, newspaper-cutout, and timeline mini-documentary videos.\n---\n\n# Map & Timeline Mini-Documentary Skill\n\n## Target Configuration\n- **Topic / Niche:** {{NICHE}}\n- **Target Platform:** {{PLATFORM}}\n- **Target Duration:** {{DURATION}} seconds\n- **Hook Style:** {{HOOK_STYLE}}\n- **Creator Style Blueprint:** {{CREATOR_STYLE}}\n\n## Production Workflow\n\n1. **0–5s Mystery Question:** Frame a surprising historical or geopolitical paradox.\n2. **Tactile Paper & Map Motion:** Animate glowing route lines on dark maps, highlighted headlines, and subtle film grain/paper textures.\n3. **Audio Layering:** Pair ambient tension underscore with crisp typewriter/camera-shutter transition SFX.\n"
+    },
+    {
+      "id": "motivational-cinematic-edit",
+      "name": "motivational-cinematic-edit",
+      "category": "Faceless & Viral Shorts",
+      "description": "Craft high-contrast dark moody motivational reels pairing crisp speech audio, orchestral beat drops, and bold serif typography.",
+      "template": "---\nname: motivational-cinematic-edit\ncategory: Faceless & Viral Shorts\ndescription: Craft high-contrast dark moody motivational reels pairing crisp speech audio, orchestral beat drops, and bold serif typography.\n---\n\n# Cinematic Motivational Edit Skill\n\n## Target Configuration\n- **Theme / Niche:** {{NICHE}}\n- **Target Platform:** {{PLATFORM}}\n- **Target Duration:** {{DURATION}} seconds\n- **Hook Style:** {{HOOK_STYLE}}\n- **Creator Style Blueprint:** {{CREATOR_STYLE}}\n\n## Production Workflow\n\n1. **0–4s Quiet Tension:** Start over moody minimal piano/ambient drone with a stark truth statement.\n2. **Beat Drop Escalation:** Time the music crescendo to the pivotal mindset shift + faster B-roll cuts (`1.2s`).\n3. **Minimalist Typography:** Use crisp white/gold centered text with heavy shadow and `-1.5 dB` limiter safety.\n"
+    },
+    {
+      "id": "mrbeast-retention-challenge",
+      "name": "mrbeast-retention-challenge",
+      "category": "General & Viral",
+      "description": "Structure high-stakes challenge or experiment videos with an immediate premise hook, escalating milestones, and zero dead-air pacing.",
+      "template": "---\nname: mrbeast-retention-challenge\ndescription: Structure high-stakes challenge or experiment videos with an immediate premise hook, escalating milestones, and zero dead-air pacing.\n---\n\n# High-Stakes Retention Challenge Skill\n\n## Target Configuration\n- **Niche / Challenge:** {{NICHE}}\n- **Target Platform:** {{PLATFORM}}\n- **Target Duration:** {{DURATION}} seconds\n- **Hook Style:** {{HOOK_STYLE}}\n- **Creator Style Blueprint:** {{CREATOR_STYLE}}\n\n## Production Rules\n\n1. **0–5s Immediate Premise & Stakes:**\n   - State the challenge, rule, or target outcome in frame 1 before any backstory.\n   - Show the visual countdown, prize/goal, or constraint on screen immediately.\n2. **Escalation Ladder:**\n   - Split the middle into 3 escalating checkpoints (`25% -> 50% -> Final Boss`) with rising tempo music.\n   - Cut every reaction beat down to the sharpest `1.5s–3s` clip (`ffmpeg` silence trim).\n3. **Payoff Without Outro Bloat:**\n   - Deliver the final result in the last 10% and cut cleanly — never ramble after the climax.\n"
+    },
+    {
+      "id": "multilingual-avatar-dub",
+      "name": "multilingual-avatar-dub",
+      "category": "General & Viral",
+      "description": "Localize tutorials and product updates into multiple languages using avatar lip-sync, translated hooks, and region-adapted captions.",
+      "template": "---\nname: multilingual-avatar-dub\ndescription: Localize tutorials and product updates into multiple languages using avatar lip-sync, translated hooks, and region-adapted captions.\n---\n\n# Multilingual Avatar & Dubbing Skill\n\n## Target Configuration\n- **Niche / Topic:** {{NICHE}}\n- **Target Platform:** {{PLATFORM}}\n- **Target Duration:** {{DURATION}} seconds\n- **Hook Style:** {{HOOK_STYLE}}\n- **Creator Style Blueprint:** {{CREATOR_STYLE}}\n\n## Localization Workflow\n\n1. **Adapt Hooks (Don't Translate Literally):** Rewrite the first 3-second hook for local idioms and search phrasing.\n2. **Audio & Lip-Sync Alignment:** Match target TTS speaking rate (`0.95x–1.10x`) to original clip length before running lip-sync.\n3. **Localized Overlays:** Re-render title cards and burned-in captions in the target script so on-screen text matches the voiceover.\n"
+    },
+    {
+      "id": "podcast-clip-extractor",
+      "name": "podcast-clip-extractor",
+      "category": "General & Viral",
+      "description": "Extract high-retention 30–60s vertical highlight clips from long interviews or podcasts with speaker reframing and word-synced captions.",
+      "template": "---\nname: podcast-clip-extractor\ndescription: Extract high-retention 30–60s vertical highlight clips from long interviews or podcasts with speaker reframing and word-synced captions.\n---\n\n# Podcast & Interview Viral Clip Skill\n\n## Target Configuration\n- **Topic / Niche:** {{NICHE}}\n- **Target Platform:** {{PLATFORM}}\n- **Target Duration:** {{DURATION}} seconds\n- **Hook Style:** {{HOOK_STYLE}}\n- **Creator Style Blueprint:** {{CREATOR_STYLE}}\n\n## Production Workflow\n\n1. **Clip Selection Rules:**\n   - Look for standalone counter-intuitive takes, concrete numbers, or emotional turning points (`25–60s` total).\n   - Start on a complete thought — slice out `\"Yeah, so basically...\"` filler openings.\n2. **9:16 Speaker Framing:**\n   - Auto-crop to active speaker (`1080x1920`) or split-screen top/bottom for heated exchanges.\n3. **High-Contrast Kinetic Subtitles:**\n   - Highlight 1–2 power words per line in accent color (`#facc15` or `#38bdf8`) and keep bottom 25% clear of platform UI.\n"
+    },
+    {
+      "id": "productivity-system-desk",
+      "name": "productivity-system-desk",
+      "category": "Business & Career",
+      "description": "Film or compose clean desk B-roll + Notion/AI workflow walkthroughs in Ali Abdaal style.",
+      "template": "---\nname: productivity-system-desk\ncategory: Business & Career\ndescription: Film or compose clean desk B-roll + Notion/AI workflow walkthroughs in Ali Abdaal style.\n---\n\n# Productivity System & Desk B-Roll Skill\n\n## Target Configuration\n- **Workflow / Niche:** {{NICHE}}\n- **Target Platform:** {{PLATFORM}}\n- **Target Duration:** {{DURATION}} seconds\n- **Hook Style:** {{HOOK_STYLE}}\n- **Creator Style Blueprint:** {{CREATOR_STYLE}}\n\n## Production Workflow\n\n1. **0–4s Friction Point:** Show the messy inbox/calendar problem every viewer feels.\n2. **3-Step System Flow:** Alternate calm talking-head or desk B-roll with clean screen captures of the template/automation.\n3. **Template Download CTA:** Link to your free Notion/GitHub workflow.\n"
+    },
+    {
+      "id": "real-estate-luxury-tour",
+      "name": "real-estate-luxury-tour",
+      "category": "E-Commerce & UGC",
+      "description": "Produce smooth speed-ramped property walkthrough videos with price, sq-ft, and neighborhood spec overlays.",
+      "template": "---\nname: real-estate-luxury-tour\ncategory: E-Commerce & UGC\ndescription: Produce smooth speed-ramped property walkthrough videos with price, sq-ft, and neighborhood spec overlays.\n---\n\n# Property & Architecture Tour Skill\n\n## Target Configuration\n- **Market / Niche:** {{NICHE}}\n- **Target Platform:** {{PLATFORM}}\n- **Target Duration:** {{DURATION}} seconds\n- **Hook Style:** {{HOOK_STYLE}}\n- **Creator Style Blueprint:** {{CREATOR_STYLE}}\n\n## Production Workflow\n\n1. **0–4s Curb / Hero Reveal:** Open on the signature view or price tag (`\"What $X buys in [City]\"`).\n2. **Speed-Ramped Walkthrough:** Smoothly accelerate doorway transitions (`2.5x`) and slow down (`1x`) in hero rooms.\n3. **Clean Spec Pills:** Overlay bed/bath/area/price pills cleanly in the top third.\n"
+    },
+    {
+      "id": "reddit-story-gameplay-bg",
+      "name": "reddit-story-gameplay-bg",
+      "category": "Faceless & Viral Shorts",
+      "description": "Assemble split-screen narration shorts pairing compelling stories with clean looping background footage and centered captions.",
+      "template": "---\nname: reddit-story-gameplay-bg\ncategory: Faceless & Viral Shorts\ndescription: Assemble split-screen narration shorts pairing compelling stories with clean looping background footage and centered captions.\n---\n\n# Split-Screen Storytelling Shorts Skill\n\n## Target Configuration\n- **Story / Niche:** {{NICHE}}\n- **Target Platform:** {{PLATFORM}}\n- **Target Duration:** {{DURATION}} seconds\n- **Hook Style:** {{HOOK_STYLE}}\n- **Creator Style Blueprint:** {{CREATOR_STYLE}}\n\n## Production Workflow\n\n1. **0–3s Cliffhanger Title Card:** Show a crisp headline card matching the spoken opening sentence.\n2. **Clean Voice + Pacing:** Strip breath gaps (`0.2s` max pause) and sync centered bold subtitles (`2–4 words/frame`).\n3. **Part-2 Loop / Resolution:** Always deliver a satisfying twist or open debate prompt in the comments.\n"
+    },
+    {
+      "id": "saas-demo-remotion",
+      "name": "saas-demo-remotion",
+      "category": "General & Viral",
+      "description": "Generate crisp programmatic SaaS product demos, kinetic typography, and UI launch videos using React/Remotion or HTML-to-Video motion components.",
+      "template": "---\nname: saas-demo-remotion\ndescription: Generate crisp programmatic SaaS product demos, kinetic typography, and UI launch videos using React/Remotion or HTML-to-Video motion components.\n---\n\n# SaaS Demo (Code-to-Video / Remotion) Skill\n\n## Target Configuration\n- **Product / Niche:** {{NICHE}}\n- **Target Platform:** {{PLATFORM}}\n- **Target Duration:** {{DURATION}} seconds\n- **Hook Style:** {{HOOK_STYLE}}\n\n## Production Workflow\n\n1. **Scene Architecture (30fps / 60fps):**\n   - **Scene 1 (0–4s):** Kinetic headline + 1-line pain point.\n   - **Scene 2 (4–18s):** Smooth 3D-tilted UI mockup with animated cursor click and zoomed-in feature reveal using `spring()` physics (avoid linear easing).\n   - **Scene 3 (18–32s):** Before vs After comparison or live metric counter (`interpolate`).\n   - **Scene 4 (Final 5s):** Logo reveal + URL + GitHub star / waitlist CTA.\n2. **Design Rules:**\n   - Limit each scene to 1 focal element and >= 25% negative space.\n   - Match typography scale (`>= 48px` headlines for 1080p) and subtle dark-glass glow cards.\n3. **Render Output:**\n   - Export `1080x1920` for Shorts/Reels or `1920x1080` for X/LinkedIn/Product Hunt (`H.264`, `crf 18`).\n"
+    },
+    {
+      "id": "science-curiosity-mythbuster",
+      "name": "science-curiosity-mythbuster",
+      "category": "Education & Explainers",
+      "description": "Create Veritasium-style curiosity-gap science and physics mythbuster videos with visual experiments.",
+      "template": "---\nname: science-curiosity-mythbuster\ncategory: Education & Explainers\ndescription: Create Veritasium-style curiosity-gap science and physics mythbuster videos with visual experiments.\n---\n\n# Science Curiosity & Mythbuster Skill\n\n## Target Configuration\n- **Topic / Niche:** {{NICHE}}\n- **Target Platform:** {{PLATFORM}}\n- **Target Duration:** {{DURATION}} seconds\n- **Hook Style:** {{HOOK_STYLE}}\n- **Creator Style Blueprint:** {{CREATOR_STYLE}}\n\n## Production Workflow\n\n1. **0–5s Counter-Intuitive Bet:** Ask a question where 90% of people guess wrong.\n2. **Visual Proof / Experiment:** Show the physical/simulated test happening before explaining the rule.\n3. **\"Aha!\" Reveal:** Deliver the clean mental model and link it to everyday life.\n"
+    },
+    {
+      "id": "tech-explainer-manim",
+      "name": "tech-explainer-manim",
+      "category": "General & Viral",
+      "description": "Create 3Blue1Brown-style technical, AI architecture, and coding concept explainer videos using Manim Python scenes and step-by-step visual intuition.",
+      "template": "---\nname: tech-explainer-manim\ndescription: Create 3Blue1Brown-style technical, AI architecture, and coding concept explainer videos using Manim Python scenes and step-by-step visual intuition.\n---\n\n# Tech & AI Explainer (Manim) Skill\n\n## Target Configuration\n- **Topic / Niche:** {{NICHE}}\n- **Target Platform:** {{PLATFORM}}\n- **Target Duration:** {{DURATION}} seconds\n- **Hook Style:** {{HOOK_STYLE}}\n\n## Production Workflow\n\n1. **Intuition Before Math:**\n   - Never dump a wall of code or equations at second 0. Open with a concrete visual question (`{{HOOK_STYLE}}`).\n   - Build complexity in 3 layers: **Analogy -> Visual Flow -> Exact Mechanism**.\n2. **Manim Scene Hygiene:**\n   - Use consistent color coding across the entire video (e.g. Input = Blue, Model/Transform = Amber, Output = Green).\n   - Use `TransformMatchingTex` / `ReplacementTransform` so objects morph smoothly instead of popping in abruptly.\n   - Leave clean margins and pause `0.6s` after major visual reveals so viewers can read.\n3. **Voice + Sync:**\n   - Write narration first, record or synthesize voiceover, then match `run_time=` in Manim to audio timestamps.\n"
+    },
+    {
+      "id": "travel-cinematic-reel",
+      "name": "travel-cinematic-reel",
+      "category": "Gaming & Lifestyle",
+      "description": "Edit beat-matched travel and street reels using whip-pan match cuts, location stamps, and color-graded B-roll.",
+      "template": "---\nname: travel-cinematic-reel\ncategory: Gaming & Lifestyle\ndescription: Edit beat-matched travel and street reels using whip-pan match cuts, location stamps, and color-graded B-roll.\n---\n\n# Cinematic Travel Reel Skill\n\n## Target Configuration\n- **Destination / Niche:** {{NICHE}}\n- **Target Platform:** {{PLATFORM}}\n- **Target Duration:** {{DURATION}} seconds\n- **Hook Style:** {{HOOK_STYLE}}\n- **Creator Style Blueprint:** {{CREATOR_STYLE}}\n\n## Production Workflow\n\n1. **0–3s Breathtaking Wide + Location Stamp:** Open on the most iconic landmark or train-window reveal.\n2. **Match Cuts Across Locations:** Link shots via matching motion direction (whip pan, step-through, sky tilt).\n3. **Saveable Itinerary Overlay:** Flash 3 hidden-spot names + budget tip so travelers save and share.\n"
+    },
+    {
+      "id": "tutorial-walkthrough-stepbystep",
+      "name": "tutorial-walkthrough-stepbystep",
+      "category": "Tech & Tutorials",
+      "description": "Create crystal-clear screen-recorded step-by-step tutorials with auto-zoom callouts, chapter markers, and zero rambling.",
+      "template": "---\nname: tutorial-walkthrough-stepbystep\ncategory: Tech & Tutorials\ndescription: Create crystal-clear screen-recorded step-by-step tutorials with auto-zoom callouts, chapter markers, and zero rambling.\n---\n\n# Step-by-Step Tutorial Skill\n\n## Target Configuration\n- **Topic / Niche:** {{NICHE}}\n- **Target Platform:** {{PLATFORM}}\n- **Target Duration:** {{DURATION}} seconds\n- **Hook Style:** {{HOOK_STYLE}}\n- **Creator Style Blueprint:** {{CREATOR_STYLE}}\n\n## Production Workflow\n\n1. **0–5s Show the Finished Result First:** Never start on an empty screen — flash the working end result immediately.\n2. **Zoom & Highlight Every Click:** Zoom 1.4x–1.8x onto buttons, terminal commands, or code lines so mobile viewers can read effortlessly.\n3. **Zero Dead Time:** Trim typing pauses and loading spinners (`ffmpeg` speed-up 4x) and add numbered step badges (`Step 1/4`).\n"
+    },
+    {
+      "id": "unboxing-first-impressions",
+      "name": "unboxing-first-impressions",
+      "category": "E-Commerce & UGC",
+      "description": "Create crisp macro tech unboxing and 45-second \"3 Pros / 1 Con\" first-impression review videos.",
+      "template": "---\nname: unboxing-first-impressions\ncategory: E-Commerce & UGC\ndescription: Create crisp macro tech unboxing and 45-second \"3 Pros / 1 Con\" first-impression review videos.\n---\n\n# Macro Unboxing & 3-Pros-1-Con Review Skill\n\n## Target Configuration\n- **Product / Niche:** {{NICHE}}\n- **Target Platform:** {{PLATFORM}}\n- **Target Duration:** {{DURATION}} seconds\n- **Hook Style:** {{HOOK_STYLE}}\n- **Creator Style Blueprint:** {{CREATOR_STYLE}}\n\n## Production Workflow\n\n1. **0–3s Peel / Snap Audio Hook:** Open on satisfying box peel or magnetic snap + `\"Worth $X?\"`.\n2. **Macro B-Roll + Real Use:** Show 3 close-up texture/port/screen shots and 1 real-world test.\n3. **Honest 3 Pros / 1 Con Card:** End with a balanced verdict card viewers trust and share.\n"
+    },
+    {
+      "id": "viral-hook-shorts",
+      "name": "viral-hook-shorts",
+      "category": "General & Viral",
+      "description": "Produce high-retention vertical Shorts/Reels/TikToks using a 3-second hook, pattern interrupts every 3–5 seconds, burned-in dynamic captions, and FFmpeg assembly.",
+      "template": "---\nname: viral-hook-shorts\ndescription: Produce high-retention vertical Shorts/Reels/TikToks using a 3-second hook, pattern interrupts every 3–5 seconds, burned-in dynamic captions, and FFmpeg assembly.\n---\n\n# Viral Hook Shorts Skill\n\n## Target Configuration\n- **Niche:** {{NICHE}}\n- **Target Platform:** {{PLATFORM}}\n- **Target Duration:** {{DURATION}} seconds\n- **Hook Style:** {{HOOK_STYLE}}\n\n## Production Workflow\n\n1. **0–3s Hook (Stop the Scroll):**\n   - Start mid-action or with a bold visual contrast. Never open with \"Hey guys\" or channel intros.\n   - Pair a short spoken hook (<= 12 words) with large 3-word on-screen text.\n2. **3–{{DURATION}}s Retention Beats:**\n   - Insert a visual change (zoom punch, B-roll cut, UI highlight, or sound riser) every **3–5 seconds**.\n   - Keep sentences tight (max 1.5s–2.5s per beat) and strip dead air (`silenceremove` in FFmpeg).\n3. **Captions & Audio Polish:**\n   - Burn high-contrast 2–3 word subtitles in the upper-middle safe zone (`y = 65%` for 9:16 so UI buttons never cover text).\n   - Normalize voiceover to `-14 LUFS` and duck background music `-18 dB` under speech.\n4. **Loop Ending / CTA:**\n   - End on an open curiosity question or a clean loop back to frame 1, with a single clear CTA.\n"
     }
   ],
   "repos": [
