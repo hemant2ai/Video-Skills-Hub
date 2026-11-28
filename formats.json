@@ -1,0 +1,74 @@
+[
+  {
+    "id": "hyperframes-web",
+    "name": "Web / HTML-to-Video (Hyperframes / CSS Motion)",
+    "best_for": "High-polish SaaS demos, agent-authored motion graphics, interactive charts",
+    "speed": "Fast (seconds)",
+    "cost": "$0 Local",
+    "polish": "9/10",
+    "viral_fit": "Product Launches, X/LinkedIn Demos",
+    "learning_curve": "Low (HTML/CSS/JS)",
+    "strengths": "LLMs write HTML/CSS natively with high visual accuracy and crisp typography.",
+    "tradeoffs": "Not meant for photorealistic real-world cinema scenes."
+  },
+  {
+    "id": "remotion",
+    "name": "React Code-to-Video (Remotion)",
+    "best_for": "Reusable SaaS templates, data-driven videos, personalized batch videos",
+    "speed": "Medium",
+    "cost": "$0 Open-Source / Cloud Optional",
+    "polish": "9.5/10",
+    "viral_fit": "Tech Reels, GitHub Repo Promos, Year-in-Review Videos",
+    "learning_curve": "Medium (React/TypeScript)",
+    "strengths": "Component reuse, frame-exact timing, huge ecosystem of templates & agent skills.",
+    "tradeoffs": "Requires Node.js + React knowledge for custom animations."
+  },
+  {
+    "id": "manim",
+    "name": "Math & Diagram Animation (Manim)",
+    "best_for": "AI architecture explainers, math/algorithm visuals, 3Blue1Brown-style tutorials",
+    "speed": "Medium",
+    "cost": "$0 Local",
+    "polish": "9.5/10",
+    "viral_fit": "Educational YouTube, Deep-Dive Tech Shorts",
+    "learning_curve": "Medium-High (Python)",
+    "strengths": "Unmatched clarity for vectors, equations, graphs, and step-by-step system flows.",
+    "tradeoffs": "Slow iteration if you only need simple talking/B-roll cuts."
+  },
+  {
+    "id": "ffmpeg-shorts",
+    "name": "FFmpeg + TTS + Captions Pipeline",
+    "best_for": "Automated daily faceless Shorts/Reels/TikToks, clips, subtitles, batch assembly",
+    "speed": "Very Fast",
+    "cost": "$0 Local (or low-cost TTS)",
+    "polish": "7.5/10",
+    "viral_fit": "Daily YouTube Shorts, Reels, Faceless Channels",
+    "learning_curve": "Low",
+    "strengths": "Battle-tested, deterministic, zero GPU required, scales to 100+ clips/day.",
+    "tradeoffs": "Visual variety depends on your B-roll/stock media and caption styling."
+  },
+  {
+    "id": "genai-video",
+    "name": "Generative AI Video (Omni Flash / Open-Sora / Wan)",
+    "best_for": "Cinematic storytelling, commercial hooks, product B-roll, image-to-video",
+    "speed": "Medium (10–60s/clip)",
+    "cost": "API Credits or Heavy GPU",
+    "polish": "9/10",
+    "viral_fit": "High-Retention Hooks, AI Storytelling, Brand Ads",
+    "learning_curve": "Low (Prompting + Reference Frames)",
+    "strengths": "Creates impossible camera shots, physics, and custom scenes from text/images.",
+    "tradeoffs": "Text rendering inside frames is weaker than Remotion/Manim."
+  },
+  {
+    "id": "avatar-lipsync",
+    "name": "AI Avatar & Lip-Sync (LivePortrait / SadTalker)",
+    "best_for": "Multilingual dubbing, founder updates, faceless tutorials",
+    "speed": "Medium",
+    "cost": "Local GPU or API",
+    "polish": "8/10",
+    "viral_fit": "Explainer Reels, Global Translations",
+    "learning_curve": "Low-Medium",
+    "strengths": "Adds human presence and eye contact without filming every take.",
+    "tradeoffs": "Can look uncanny if lighting or audio cadence is mismatched."
+  }
+]

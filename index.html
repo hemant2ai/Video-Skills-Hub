@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Video Skills Hub — Top Video Repos, Format Comparison &amp; Viral Skill Studio</title>
+  <style>
+    :root {
+      --bg: #080b16;
+      --surface: #11172a;
+      --surface-2: #17203a;
+      --border: #263459;
+      --text: #eef2ff;
+      --muted: #98a7cc;
+      --accent: #ec4899;
+      --blue: #38bdf8;
+      --green: #22c55e;
+      --amber: #f59e0b;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top right, #2e1042 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.5;
+      min-height: 100vh;
+    }
+
+    .container { max-width: 1260px; margin: 0 auto; padding: 28px 20px 64px; }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+
+    h1 { margin: 0 0 6px; font-size: clamp(1.65rem, 3vw, 2.25rem); letter-spacing: -0.02em; }
+    .subtitle { margin: 0; color: var(--muted); font-size: 0.96rem; max-width: 720px; }
+    .header-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 9px 14px;
+      border-radius: 10px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: var(--surface);
+      cursor: pointer;
+    }
+    .btn:hover { background: var(--surface-2); border-color: var(--blue); }
+    .btn-primary { background: linear-gradient(135deg, #ec4899, #8b5cf6); border: none; color: #fff; }
+    .btn-primary:hover { opacity: 0.92; }
+    .btn-sm { padding: 5px 10px; font-size: 0.8rem; border-radius: 8px; }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    .kpi-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+    }
+    .kpi-label { color: var(--muted); font-size: 0.77rem; text-transform: uppercase; letter-spacing: 0.04em; }
+    .kpi-value { font-size: 1.55rem; font-weight: 700; margin-top: 4px; }
+
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+    }
+    .tab-btn {
+      padding: 8px 16px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.91rem;
+      cursor: pointer;
+    }
+    .tab-btn.active { background: rgba(236, 72, 153, 0.16); border-color: var(--accent); color: #fff; }
+
+    .controls {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      display: grid;
+      grid-template-columns: 2fr repeat(4, minmax(135px, 1fr));
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    @media (max-width: 980px) {
+      .controls { grid-template-columns: 1fr 1fr; }
+      .controls input { grid-column: 1 / -1; }
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 0.89rem;
+      font-family: inherit;
+      outline: none;
+    }
+    input:focus, select:focus, textarea:focus { border-color: var(--blue); }
+
+    .table-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow-x: auto;
+    }
+    table { width: 100%; border-collapse: collapse; min-width: 920px; }
+    th, td { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--border); font-size: 0.9rem; vertical-align: middle; }
+    th {
+      background: var(--surface-2);
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    tbody tr:hover { background: rgba(236, 72, 153, 0.05); }
+    tbody tr:last-child td { border-bottom: none; }
+
+    .repo-link { font-weight: 700; color: #fff; text-decoration: none; }
+    .repo-link:hover { color: var(--blue); text-decoration: underline; }
+    .sub-text { color: var(--muted); font-size: 0.8rem; margin-top: 2px; max-width: 400px; }
+
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .b-fmt { background: rgba(56, 189, 248, 0.16); color: #7dd3fc; }
+    .b-rocket { background: rgba(236, 72, 153, 0.2); color: #f472b6; }
+    .b-std { background: rgba(245, 158, 11, 0.18); color: #fbbf24; }
+    .b-gem { background: rgba(34, 197, 94, 0.18); color: #4ade80; }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+    }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1.2fr; gap: 18px; margin-top: 14px; }
+    @media (max-width: 860px) { .grid-2 { grid-template-columns: 1fr; } }
+
+    .winner-banner {
+      background: linear-gradient(135deg, rgba(236, 72, 153, 0.16), rgba(56, 189, 248, 0.14));
+      border: 1px solid rgba(236, 72, 153, 0.45);
+      border-radius: 14px;
+      padding: 16px;
+      margin: 14px 0;
+    }
+
+    .code-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.82rem;
+      white-space: pre-wrap;
+      color: #dbeafe;
+      max-height: 440px;
+      overflow-y: auto;
+    }
+
+    .field { margin-bottom: 12px; }
+    .field label { display: block; font-size: 0.84rem; font-weight: 600; margin-bottom: 6px; color: #dbeafe; }
+    .meta-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; color: var(--muted); font-size: 0.88rem; margin-bottom: 10px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>Video Skills Hub</h1>
+        <p class="subtitle">
+          Auto-updated rankings of top open-source video repos &amp; skills, side-by-side skill format comparisons, and customizable viral <code>SKILL.md</code> templates.
+        </p>
+      </div>
+      <div class="header-actions">
+        <a class="btn" href="Repos.csv" download>Download CSV</a>
+        <a class="btn" href="https://github.com/hemant2ai/Video-Skills-Hub" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
+        <button type="button" class="btn btn-primary" id="jump-studio-btn">🎬 Customize a Video Skill</button>
+      </div>
+    </header>
+
+    <section class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-label">Tracked Video Repos</div>
+        <div class="kpi-value" id="kpi-total">—</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Trending Rockets</div>
+        <div class="kpi-value" id="kpi-trending">—</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Skill Formats Compared</div>
+        <div class="kpi-value" id="kpi-formats">6</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Ready SKILL.md Templates</div>
+        <div class="kpi-value">5</div>
+      </div>
+    </section>
+
+    <nav class="tabs" aria-label="Views">
+      <button type="button" class="tab-btn active" data-tab="leaderboard">🏆 Top Video Repos</button>
+      <button type="button" class="tab-btn" data-tab="compare">📊 Which Skill Works Best?</button>
+      <button type="button" class="tab-btn" data-tab="studio">🎬 Viral Skill Customizer</button>
+      <button type="button" class="tab-btn" data-tab="suggest">💡 Nominate Repo / Skill</button>
+    </nav>
+
+    <section id="leaderboard-panel">
+      <div class="controls">
+        <input type="search" id="search" placeholder="Search video repo, skill, description (e.g. remotion, shorts, sora, manim)..." />
+        <select id="format-filter" aria-label="Filter by format">
+          <option value="all">All Skill Formats</option>
+        </select>
+        <select id="tier-filter" aria-label="Filter by tier">
+          <option value="all">All Tiers</option>
+          <option value="Trending Rocket">Trending Rocket</option>
+          <option value="Industry Standard">Industry Standard</option>
+          <option value="Rising Skill / Gem">Rising Skill / Gem</option>
+          <option value="Top Video Tool">Top Video Tool</option>
+        </select>
+        <select id="lang-filter" aria-label="Filter by language">
+          <option value="all">All Languages</option>
+        </select>
+        <select id="sort-by" aria-label="Sort repos">
+          <option value="score">Sort: Radar Score</option>
+          <option value="stars">Sort: Most Stars</option>
+          <option value="velocity">Sort: Fastest Rising</option>
+        </select>
+      </div>
+
+      <div class="meta-bar">
+        <span id="result-count">Loading video repositories...</span>
+        <span id="last-updated"></span>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Repository</th>
+              <th>Format</th>
+              <th>Language</th>
+              <th>Stars &amp; Velocity</th>
+              <th>Score</th>
+            </tr>
+          </thead>
+          <tbody id="repos-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="compare-panel" hidden>
+      <div class="card">
+        <h2 style="margin: 0 0 8px; font-size: 1.15rem;">Find the Best Video Skill Format for Your Goal</h2>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px;">
+          <div class="field" style="margin-bottom: 0;">
+            <label for="goal-select">What kind of video do you want to create?</label>
+            <select id="goal-select">
+              <option value="ffmpeg-shorts">Daily Viral Shorts / Reels / TikToks (Fast &amp; Automated)</option>
+              <option value="hyperframes-web">SaaS Demo / Web Motion Graphics (Agent-Friendly)</option>
+              <option value="remotion">Reusable Product Launch / Data Videos (React)</option>
+              <option value="manim">AI / Math / Coding Architecture Explainers</option>
+              <option value="genai-video">Cinematic Storytelling / Product B-Roll</option>
+              <option value="avatar-lipsync">Talking-Head Presenter / Multilingual Dubbing</option>
+            </select>
+          </div>
+        </div>
+        <div id="format-recommendation" class="winner-banner"></div>
+      </div>
+
+      <div class="table-wrap" style="margin-top: 16px;">
+        <table>
+          <thead>
+            <tr>
+              <th>Skill Format</th>
+              <th>Best For</th>
+              <th>Speed</th>
+              <th>Cost</th>
+              <th>Polish</th>
+              <th>Viral Fit</th>
+              <th>Trade-offs</th>
+            </tr>
+          </thead>
+          <tbody id="formats-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="studio-panel" hidden>
+      <p class="subtitle">Customize any portable <code>SKILL.md</code> template below for Antigravity, Claude Code, Cursor, or Gemini CLI — then copy or download it.</p>
+      <div class="grid-2">
+        <div class="card">
+          <div class="field">
+            <label for="st-skill">1. Choose Base Video Skill</label>
+            <select id="st-skill">
+              <option value="viral-hook-shorts">viral-hook-shorts (Shorts/Reels Retention + Captions)</option>
+              <option value="saas-demo-remotion">saas-demo-remotion (SaaS Launch &amp; UI Motion)</option>
+              <option value="tech-explainer-manim">tech-explainer-manim (3Blue1Brown-Style Explainers)</option>
+              <option value="generative-broll-director">generative-broll-director (AI B-Roll &amp; Shot Prompts)</option>
+              <option value="github-repo-showcase">github-repo-showcase (Turn Any Repo Into Launch Video)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="st-niche">2. Your Topic / Product / Niche</label>
+            <input type="text" id="st-niche" value="AI Developer Tools &amp; Career Guides" />
+          </div>
+          <div class="field">
+            <label for="st-platform">3. Target Platform</label>
+            <select id="st-platform">
+              <option>YouTube Shorts (9:16)</option>
+              <option>Instagram Reels (9:16)</option>
+              <option>X / LinkedIn Feed (16:9 or 1:1)</option>
+              <option>YouTube Long-Form (16:9)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="st-duration">4. Target Duration (seconds)</label>
+            <input type="number" id="st-duration" min="15" max="300" value="45" />
+          </div>
+          <div class="field">
+            <label for="st-hook">5. Viral Hook Style</label>
+            <select id="st-hook">
+              <option>Contrarian / Myth-Busting ("Stop doing X...")</option>
+              <option>Curiosity Gap ("Here is what 99% miss...")</option>
+              <option>Result First ("I built X in 60 seconds...")</option>
+              <option>Pain Point Callout ("Tired of X?")</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="meta-bar">
+            <strong>Generated <code>SKILL.md</code> Preview</strong>
+            <div style="display: flex; gap: 8px;">
+              <button type="button" class="btn btn-sm" id="copy-skill-btn">Copy SKILL.md</button>
+              <button type="button" class="btn btn-sm btn-primary" id="dl-skill-btn">Download SKILL.md</button>
+            </div>
+          </div>
+          <div id="skill-preview" class="code-box"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="suggest-panel" hidden>
+      <div class="card">
+        <h2 style="margin: 0 0 6px; font-size: 1.15rem;">💡 Nominate a Video Skill or Open-Source Video Repo</h2>
+        <p class="subtitle" style="margin-bottom: 14px;">Know a trending video skill, Remotion template, or AI video pipeline? Submit it to the leaderboard.</p>
+        <div class="field">
+          <label for="nom-repo">GitHub Repository (owner/repo)</label>
+          <input type="text" id="nom-repo" placeholder="e.g. remotion-dev/remotion" />
+        </div>
+        <div class="field">
+          <label for="nom-format">Skill Format</label>
+          <select id="nom-format">
+            <option>React Code-to-Video (Remotion)</option>
+            <option>Web / HTML-to-Video</option>
+            <option>Explainer Animation (Manim)</option>
+            <option>Shorts &amp; Automation (FFmpeg)</option>
+            <option>Generative AI Video</option>
+            <option>AI Avatar &amp; Lip-Sync</option>
+          </select>
+        </div>
+        <button type="button" class="btn btn-primary" id="nom-submit-btn">Submit Nomination on GitHub →</button>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    const SKILL_TEMPLATES = {
+      "viral-hook-shorts": `---\nname: viral-hook-shorts\ndescription: Produce high-retention vertical Shorts/Reels using a 3-second hook, pattern interrupts every 3-5s, and dynamic captions.\n---\n\n# Viral Hook Shorts Skill\n- **Niche:** {{NICHE}}\n- **Platform:** {{PLATFORM}}\n- **Duration:** {{DURATION}}s\n- **Hook Style:** {{HOOK_STYLE}}\n\n1. **0-3s Hook:** Open mid-action with <=12 spoken words + 3-word bold on-screen headline.\n2. **Retention Beats:** Add a visual cut, zoom punch, or SFX riser every 3-5 seconds.\n3. **Captions & Audio:** Burn high-contrast captions in upper-middle safe zone; normalize voice to -14 LUFS.\n4. **Loop Ending:** Close with an open curiosity loop back to frame 1.`,
+      "saas-demo-remotion": `---\nname: saas-demo-remotion\ndescription: Generate crisp programmatic SaaS product launch videos and kinetic UI motion using Remotion/React.\n---\n\n# SaaS Demo (Code-to-Video) Skill\n- **Product / Niche:** {{NICHE}}\n- **Platform:** {{PLATFORM}}\n- **Duration:** {{DURATION}}s\n- **Hook Style:** {{HOOK_STYLE}}\n\n1. **0-4s:** Kinetic problem headline using spring() physics.\n2. **4-20s:** 3D-tilted UI reveal with animated cursor + zoomed feature highlight.\n3. **20-{{DURATION}}s:** Before/After metrics + GitHub repo/URL CTA.`,
+      "tech-explainer-manim": `---\nname: tech-explainer-manim\ndescription: Create 3Blue1Brown-style technical and AI architecture explainer animations using Manim Python scenes.\n---\n\n# Tech & AI Explainer (Manim) Skill\n- **Topic / Niche:** {{NICHE}}\n- **Platform:** {{PLATFORM}}\n- **Duration:** {{DURATION}}s\n- **Hook Style:** {{HOOK_STYLE}}\n\n1. Open with a visual intuition question — never dump equations at second 0.\n2. Layer complexity in 3 steps: Analogy -> Visual Flow -> Exact Mechanism.\n3. Use consistent color coding (Input=Blue, Transform=Amber, Output=Green) and smooth transforms.`,
+      "generative-broll-director": `---\nname: generative-broll-director\ndescription: Direct multi-shot generative AI videos with consistent lighting, camera motion, and reference frames.\n---\n\n# Generative AI Video Director Skill\n- **Story / Niche:** {{NICHE}}\n- **Platform:** {{PLATFORM}}\n- **Duration:** {{DURATION}}s\n- **Hook Style:** {{HOOK_STYLE}}\n\n1. Format each 5-10s prompt as: [Subject + Action] + [Lighting] + [Camera Motion] + [Audio Cue].\n2. Reuse 1-3 reference images for character/product continuity across cuts.\n3. Overlay crisp titles & captions in post (FFmpeg/Remotion) rather than inside diffusion frames.`,
+      "github-repo-showcase": `---\nname: github-repo-showcase\ndescription: Turn any GitHub repo README and demo into a 45-second viral launch video.\n---\n\n# GitHub Repo Launch Video Skill\n- **Repo / Niche:** {{NICHE}}\n- **Platform:** {{PLATFORM}}\n- **Duration:** {{DURATION}}s\n- **Hook Style:** {{HOOK_STYLE}}\n\n1. **0-4s:** Show the exact developer pain point.\n2. **4-14s:** 1-command terminal install & instant live output.\n3. **14-32s:** Rapid zoom cuts of 2-3 killer UI/CLI features.\n4. **32-{{DURATION}}s:** Test pass badge + GitHub URL star CTA.`
+    };
+
+    let allRepos = [];
+    let allFormats = [];
+
+    function fmtNum(n) { return Number(n || 0).toLocaleString(); }
+
+    function tierClass(t) {
+      if (t === "Trending Rocket") return "badge b-rocket";
+      if (t === "Industry Standard") return "badge b-std";
+      if (t === "Rising Skill / Gem") return "badge b-gem";
+      return "badge b-fmt";
+    }
+
+    function switchTab(tab) {
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.toggle("active", b.dataset.tab === tab));
+      document.getElementById("leaderboard-panel").hidden = tab !== "leaderboard";
+      document.getElementById("compare-panel").hidden = tab !== "compare";
+      document.getElementById("studio-panel").hidden = tab !== "studio";
+      document.getElementById("suggest-panel").hidden = tab !== "suggest";
+    }
+
+    async function loadData() {
+      const resp = await fetch("data/video_radar.json", { cache: "no-store" });
+      const payload = await resp.json();
+      allRepos = payload.repos || [];
+      allFormats = payload.formats || [];
+      if (payload.as_of_date) {
+        document.getElementById("last-updated").textContent = `Last synced: ${payload.as_of_date}`;
+      }
+    }
+
+    function populate() {
+      const fmts = [...new Set(allRepos.map(r => r.format).filter(Boolean))].sort();
+      const fmtSel = document.getElementById("format-filter");
+      fmts.forEach(f => { const o = document.createElement("option"); o.value = f; o.textContent = f; fmtSel.appendChild(o); });
+
+      const langs = [...new Set(allRepos.map(r => r.language).filter(Boolean))].sort();
+      const langSel = document.getElementById("lang-filter");
+      langs.forEach(l => { const o = document.createElement("option"); o.value = l; o.textContent = l; langSel.appendChild(o); });
+
+      document.getElementById("kpi-total").textContent = String(allRepos.length);
+      document.getElementById("kpi-trending").textContent = String(allRepos.filter(r => r.tier === "Trending Rocket").length);
+      document.getElementById("kpi-formats").textContent = String(allFormats.length || 6);
+    }
+
+    function renderLeaderboard() {
+      const q = document.getElementById("search").value.trim().toLowerCase();
+      const fmt = document.getElementById("format-filter").value;
+      const tier = document.getElementById("tier-filter").value;
+      const lang = document.getElementById("lang-filter").value;
+      const sort = document.getElementById("sort-by").value;
+
+      const filtered = allRepos.filter(r => {
+        if (fmt !== "all" && r.format !== fmt) return false;
+        if (tier !== "all" && r.tier !== tier) return false;
+        if (lang !== "all" && r.language !== lang) return false;
+        if (q) {
+          const hay = `${r.full_name} ${r.description} ${r.format} ${(r.topics || []).join(" ")}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      filtered.sort((a, b) => {
+        if (sort === "stars") return b.stars - a.stars;
+        if (sort === "velocity") return b.velocity - a.velocity;
+        return b.score - a.score;
+      });
+
+      document.getElementById("result-count").textContent = `Showing ${filtered.length} of ${allRepos.length} video repos`;
+      const tbody = document.getElementById("repos-body");
+      tbody.innerHTML = "";
+      filtered.forEach((r, idx) => {
+        const tr = document.createElement("tr");
+
+        const tdIdx = document.createElement("td");
+        tdIdx.style.fontWeight = "700";
+        tdIdx.textContent = `#${idx + 1}`;
+
+        const tdRepo = document.createElement("td");
+        const a = document.createElement("a");
+        a.className = "repo-link";
+        a.href = r.url;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        a.textContent = r.full_name;
+        const tb = document.createElement("span");
+        tb.className = tierClass(r.tier);
+        tb.style.marginLeft = "8px";
+        tb.textContent = r.tier;
+        const desc = document.createElement("div");
+        desc.className = "sub-text";
+        desc.textContent = r.description;
+        tdRepo.append(a, tb, desc);
+
+        const tdFmt = document.createElement("td");
+        const fb = document.createElement("span");
+        fb.className = "badge b-fmt";
+        fb.textContent = r.format;
+        tdFmt.appendChild(fb);
+
+        const tdLang = document.createElement("td");
+        tdLang.textContent = r.language;
+
+        const tdStats = document.createElement("td");
+        tdStats.innerHTML = `<strong>★ ${fmtNum(r.stars)}</strong><div class="sub-text">${r.velocity}/day · ⑂ ${fmtNum(r.forks)}</div>`;
+
+        const tdScore = document.createElement("td");
+        tdScore.style.fontWeight = "700";
+        tdScore.textContent = String(r.score);
+
+        tr.append(tdIdx, tdRepo, tdFmt, tdLang, tdStats, tdScore);
+        tbody.appendChild(tr);
+      });
+    }
+
+    function renderComparison() {
+      const goalId = document.getElementById("goal-select").value;
+      const picked = allFormats.find(f => f.id === goalId) || allFormats[0];
+      const banner = document.getElementById("format-recommendation");
+      if (picked) {
+        banner.innerHTML = `<strong>🏆 Best Format Match: ${picked.name}</strong><div class="sub-text" style="color:#eef2ff; max-width:none; margin-top:6px;">${picked.strengths} Best for: ${picked.best_for} · Cost: ${picked.cost}</div>`;
+      }
+
+      const tbody = document.getElementById("formats-body");
+      tbody.innerHTML = "";
+      allFormats.forEach(f => {
+        const tr = document.createElement("tr");
+        if (f.id === goalId) tr.style.background = "rgba(236, 72, 153, 0.09)";
+        tr.innerHTML = `
+          <td><strong>${f.name}</strong></td>
+          <td>${f.best_for}</td>
+          <td>${f.speed}</td>
+          <td>${f.cost}</td>
+          <td>${f.polish}</td>
+          <td>${f.viral_fit}</td>
+          <td class="sub-text">${f.tradeoffs}</td>
+        `;
+        tbody.appendChild(tr);
+      });
+    }
+
+    function renderSkillStudio() {
+      const skill = document.getElementById("st-skill").value;
+      const niche = document.getElementById("st-niche").value.trim() || "AI Tools";
+      const platform = document.getElementById("st-platform").value;
+      const duration = document.getElementById("st-duration").value || "45";
+      const hook = document.getElementById("st-hook").value;
+
+      const tpl = SKILL_TEMPLATES[skill] || "";
+      const out = tpl
+        .replaceAll("{{NICHE}}", niche)
+        .replaceAll("{{PLATFORM}}", platform)
+        .replaceAll("{{DURATION}}", duration)
+        .replaceAll("{{HOOK_STYLE}}", hook);
+      document.getElementById("skill-preview").textContent = out;
+    }
+
+    async function init() {
+      await loadData();
+      populate();
+      renderLeaderboard();
+      renderComparison();
+      renderSkillStudio();
+
+      document.querySelectorAll(".tab-btn").forEach(b => b.addEventListener("click", () => switchTab(b.dataset.tab)));
+      document.getElementById("jump-studio-btn").addEventListener("click", () => switchTab("studio"));
+
+      ["search", "format-filter", "tier-filter", "lang-filter", "sort-by"].forEach(id => {
+        document.getElementById(id).addEventListener("input", renderLeaderboard);
+        document.getElementById(id).addEventListener("change", renderLeaderboard);
+      });
+      document.getElementById("goal-select").addEventListener("change", renderComparison);
+      ["st-skill", "st-niche", "st-platform", "st-duration", "st-hook"].forEach(id => {
+        document.getElementById(id).addEventListener("input", renderSkillStudio);
+        document.getElementById(id).addEventListener("change", renderSkillStudio);
+      });
+
+      document.getElementById("copy-skill-btn").addEventListener("click", async () => {
+        const btn = document.getElementById("copy-skill-btn");
+        await navigator.clipboard.writeText(document.getElementById("skill-preview").textContent);
+        btn.textContent = "Copied!";
+        setTimeout(() => { btn.textContent = "Copy SKILL.md"; }, 1800);
+      });
+
+      document.getElementById("dl-skill-btn").addEventListener("click", () => {
+        const content = document.getElementById("skill-preview").textContent;
+        const blob = new Blob([content], { type: "text/markdown" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = "SKILL.md";
+        a.click();
+        URL.revokeObjectURL(url);
+      });
+
+      document.getElementById("nom-submit-btn").addEventListener("click", () => {
+        const repo = document.getElementById("nom-repo").value.trim();
+        const fmt = document.getElementById("nom-format").value;
+        const params = new URLSearchParams({
+          template: "submit_video_repo.yml",
+          title: `[Video Repo]: ${repo || "<owner/repo>"}`,
+          repo,
+          format: fmt
+        });
+        window.open(`https://github.com/hemant2ai/Video-Skills-Hub/issues/new?${params.toString()}`, "_blank", "noopener,noreferrer");
+      });
+    }
+
+    window.addEventListener("DOMContentLoaded", init);
+  </script>
+</body>
+</html>

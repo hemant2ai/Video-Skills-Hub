@@ -1,0 +1,1 @@
+# Video-Skills-Hub uses Python's standard library only — zero external packages required.

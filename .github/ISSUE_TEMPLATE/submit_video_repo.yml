@@ -1,0 +1,25 @@
+name: Nominate a Video Repo or Skill
+description: Suggest an open-source video tool, AI video generator, or agent video skill.
+title: "[Video Repo]: <owner/repo>"
+labels: ["video-nomination"]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: GitHub Repository (owner/repo)
+      placeholder: e.g. remotion-dev/remotion
+    validations:
+      required: true
+  - type: dropdown
+    id: format
+    attributes:
+      label: Skill Format
+      options:
+        - React Code-to-Video (Remotion)
+        - Web / HTML-to-Video
+        - Explainer Animation (Manim)
+        - Shorts & Automation (FFmpeg)
+        - Generative AI Video
+        - AI Avatar & Lip-Sync
+    validations:
+      required: true

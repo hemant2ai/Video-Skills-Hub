@@ -1,0 +1,12 @@
+[
+  { "repo": "remotion-dev/remotion", "format": "React Code-to-Video (Remotion)" },
+  { "repo": "3b1b/manim", "format": "Explainer Animation (Manim)" },
+  { "repo": "ManimCommunity/manim", "format": "Explainer Animation (Manim)" },
+  { "repo": "Zulko/moviepy", "format": "Shorts & Automation (FFmpeg)" },
+  { "repo": "harry0703/MoneyPrinterTurbo", "format": "Shorts & Automation (FFmpeg)" },
+  { "repo": "RayVentura/ShortGPT", "format": "Shorts & Automation (FFmpeg)" },
+  { "repo": "heygen-com/hyperframes", "format": "Web / HTML-to-Video" },
+  { "repo": "OpenMontageInc/OpenMontage", "format": "Generative AI Video" },
+  { "repo": "hpcaitech/Open-Sora", "format": "Generative AI Video" },
+  { "repo": "Wan-Video/Wan2.1", "format": "Generative AI Video" }
+]
