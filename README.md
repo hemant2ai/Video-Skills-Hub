@@ -15,7 +15,7 @@
 ## 📊 Live Video Radar Snapshot
 
 <!-- VIDEO_STATS:START -->
-- **Last Synced:** 2026-12-01 (UTC)
+- **Last Synced:** 2026-12-02 (UTC)
 - **Tracked Video Repos:** 99 | **Ready-Made Skills:** 30
 - **Formats:** Shorts & Automation (FFmpeg) (`32`), Generative AI Video (`22`), Explainer Animation (Manim) (`15`), React Code-to-Video (Remotion) (`14`), Video Tools & Skills (`8`), Web / HTML-to-Video (`4`), AI Avatar & Lip-Sync (`4`)
 <!-- VIDEO_STATS:END -->
@@ -102,26 +102,26 @@ python skill_customizer.py --skill viral-hook-shorts --creator mrbeast --niche "
 <!-- VIDEO_TABLE:START -->
 | # | Repository | Format | Language | Stars | Velocity | Score | Tier |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | Shorts & Automation (FFmpeg) | Python | 146,910 | 147.66/day | **98.6** | `Industry Standard` |
-| 2 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Web / HTML-to-Video | TypeScript | 93,400 | 351.15/day | **96.0** | `Trending Rocket` |
-| 3 | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Generative AI Video | Python | 84,617 | 343.38/day | **93.0** | `Trending Rocket` |
-| 4 | [hypit-ai/hypit](https://github.com/hypit-ai/hypit) | Video Tools & Skills | TypeScript | 31,955 | 257.12/day | **90.7** | `Trending Rocket` |
-| 5 | [storytold/filmcraft](https://github.com/storytold/filmcraft) | Shorts & Automation (FFmpeg) | Rust | 19,304 | 313.92/day | **89.9** | `Trending Rocket` |
-| 6 | [remotion-dev/remotion](https://github.com/remotion-dev/remotion) | React Code-to-Video (Remotion) | TypeScript | 76,828 | 32.68/day | **89.5** | `Industry Standard` |
-| 7 | [jub0t/Concat](https://github.com/jub0t/Concat) | Shorts & Automation (FFmpeg) | Rust | 23,659 | 243.18/day | **89.2** | `Trending Rocket` |
-| 8 | [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | React Code-to-Video (Remotion) | TypeScript | 23,824 | 177.03/day | **88.8** | `Trending Rocket` |
-| 9 | [HBAI-Ltd/Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app) | Shorts & Automation (FFmpeg) | TypeScript | 23,314 | 76.28/day | **87.3** | `Trending Rocket` |
-| 10 | [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) | Shorts & Automation (FFmpeg) | Python | 15,046 | 464.58/day | **87.1** | `Trending Rocket` |
-| 11 | [Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI) | Generative AI Video | JavaScript | 37,077 | 28.49/day | **86.4** | `Industry Standard` |
-| 12 | [nexu-io/openmotion](https://github.com/nexu-io/openmotion) | Shorts & Automation (FFmpeg) | TypeScript | 17,877 | 87.78/day | **85.5** | `Trending Rocket` |
-| 13 | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | Shorts & Automation (FFmpeg) | Python | 13,041 | 147.43/day | **85.2** | `Trending Rocket` |
-| 14 | [latent-spaces/brag](https://github.com/latent-spaces/brag) | Web / HTML-to-Video | Python | 23,026 | 137.68/day | **84.9** | `Trending Rocket` |
-| 15 | [ManimCommunity/manim](https://github.com/ManimCommunity/manim) | Explainer Animation (Manim) | Python | 43,165 | 18.08/day | **84.3** | `Industry Standard` |
-| 16 | [3b1b/manim](https://github.com/3b1b/manim) | Explainer Animation (Manim) | Python | 97,125 | 22.74/day | **82.4** | `Industry Standard` |
-| 17 | [kaomei/stickman-video-director](https://github.com/kaomei/stickman-video-director) | Shorts & Automation (FFmpeg) | JavaScript | 9,315 | 77.79/day | **82.4** | `Trending Rocket` |
-| 18 | [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | Video Tools & Skills | TypeScript | 5,557 | 128.32/day | **80.3** | `Trending Rocket` |
-| 19 | [mutonby/openshorts](https://github.com/mutonby/openshorts) | Shorts & Automation (FFmpeg) | Python | 10,123 | 29.21/day | **79.9** | `Rising Skill / Gem` |
-| 20 | [HKUDS/ViMax](https://github.com/HKUDS/ViMax) | Generative AI Video | Python | 13,072 | 21.41/day | **79.7** | `Rising Skill / Gem` |
+| 1 | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | Shorts & Automation (FFmpeg) | Python | 147,122 | 147.72/day | **98.6** | `Industry Standard` |
+| 2 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Web / HTML-to-Video | TypeScript | 94,158 | 352.66/day | **96.0** | `Trending Rocket` |
+| 3 | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Generative AI Video | Python | 84,919 | 343.2/day | **96.0** | `Trending Rocket` |
+| 4 | [hypit-ai/hypit](https://github.com/hypit-ai/hypit) | Video Tools & Skills | TypeScript | 32,039 | 255.72/day | **90.7** | `Trending Rocket` |
+| 5 | [storytold/filmcraft](https://github.com/storytold/filmcraft) | Shorts & Automation (FFmpeg) | Rust | 19,348 | 309.56/day | **90.0** | `Trending Rocket` |
+| 6 | [remotion-dev/remotion](https://github.com/remotion-dev/remotion) | React Code-to-Video (Remotion) | TypeScript | 77,074 | 32.77/day | **89.5** | `Industry Standard` |
+| 7 | [jub0t/Concat](https://github.com/jub0t/Concat) | Shorts & Automation (FFmpeg) | Rust | 23,933 | 243.47/day | **89.3** | `Trending Rocket` |
+| 8 | [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | React Code-to-Video (Remotion) | TypeScript | 24,050 | 177.38/day | **88.8** | `Trending Rocket` |
+| 9 | [HBAI-Ltd/Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app) | Shorts & Automation (FFmpeg) | TypeScript | 23,421 | 76.38/day | **87.3** | `Trending Rocket` |
+| 10 | [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) | Shorts & Automation (FFmpeg) | Python | 15,407 | 461.35/day | **87.2** | `Trending Rocket` |
+| 11 | [Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI) | Generative AI Video | JavaScript | 37,288 | 28.63/day | **86.5** | `Industry Standard` |
+| 12 | [nexu-io/openmotion](https://github.com/nexu-io/openmotion) | Shorts & Automation (FFmpeg) | TypeScript | 18,165 | 88.75/day | **85.6** | `Trending Rocket` |
+| 13 | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | Shorts & Automation (FFmpeg) | Python | 13,396 | 149.73/day | **85.4** | `Trending Rocket` |
+| 14 | [latent-spaces/brag](https://github.com/latent-spaces/brag) | Web / HTML-to-Video | Python | 23,091 | 137.24/day | **84.9** | `Trending Rocket` |
+| 15 | [ManimCommunity/manim](https://github.com/ManimCommunity/manim) | Explainer Animation (Manim) | Python | 43,201 | 18.09/day | **84.3** | `Industry Standard` |
+| 16 | [kaomei/stickman-video-director](https://github.com/kaomei/stickman-video-director) | Shorts & Automation (FFmpeg) | JavaScript | 9,494 | 78.63/day | **82.6** | `Trending Rocket` |
+| 17 | [3b1b/manim](https://github.com/3b1b/manim) | Explainer Animation (Manim) | Python | 97,160 | 22.74/day | **82.4** | `Industry Standard` |
+| 18 | [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | Video Tools & Skills | TypeScript | 5,587 | 126.07/day | **80.3** | `Trending Rocket` |
+| 19 | [mutonby/openshorts](https://github.com/mutonby/openshorts) | Shorts & Automation (FFmpeg) | Python | 10,166 | 29.25/day | **79.9** | `Rising Skill / Gem` |
+| 20 | [HKUDS/ViMax](https://github.com/HKUDS/ViMax) | Generative AI Video | Python | 13,080 | 21.39/day | **79.7** | `Rising Skill / Gem` |
 <!-- VIDEO_TABLE:END -->
 
 ⭐ **Star this repo if these video skills, visual previews, and rankings help your content go viral!**

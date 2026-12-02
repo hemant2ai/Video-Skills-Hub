@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T01:31:25.086431+00:00",
-  "as_of_date": "2026-12-01",
+  "generated_at": "2026-12-02T01:44:57.938374+00:00",
+  "as_of_date": "2026-12-02",
   "total": 99,
   "total_skills": 30,
   "formats": [
@@ -303,9 +303,9 @@
       "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
       "format": "Shorts & Automation (FFmpeg)",
       "language": "Python",
-      "stars": 146910,
-      "forks": 23700,
-      "velocity": 147.66,
+      "stars": 147122,
+      "forks": 23742,
+      "velocity": 147.72,
       "score": 98.6,
       "tier": "Industry Standard",
       "topics": [
@@ -325,9 +325,9 @@
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "format": "Web / HTML-to-Video",
       "language": "TypeScript",
-      "stars": 93400,
-      "forks": 8740,
-      "velocity": 351.15,
+      "stars": 94158,
+      "forks": 8822,
+      "velocity": 352.66,
       "score": 96.0,
       "tier": "Trending Rocket",
       "topics": [
@@ -338,7 +338,7 @@
         "ai-video-editor",
         "animation"
       ],
-      "pushed_at": "2026-12-01"
+      "pushed_at": "2026-12-02"
     },
     {
       "rank": 3,
@@ -347,10 +347,10 @@
       "description": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.",
       "format": "Generative AI Video",
       "language": "Python",
-      "stars": 84617,
-      "forks": 11541,
-      "velocity": 343.38,
-      "score": 93.0,
+      "stars": 84919,
+      "forks": 11597,
+      "velocity": 343.2,
+      "score": 96.0,
       "tier": "Trending Rocket",
       "topics": [
         "agent",
@@ -360,7 +360,7 @@
         "copilot",
         "cursor"
       ],
-      "pushed_at": "2026-11-16"
+      "pushed_at": "2026-12-01"
     },
     {
       "rank": 4,
@@ -369,9 +369,9 @@
       "description": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
       "format": "Video Tools & Skills",
       "language": "TypeScript",
-      "stars": 31955,
-      "forks": 3785,
-      "velocity": 257.12,
+      "stars": 32039,
+      "forks": 3793,
+      "velocity": 255.72,
       "score": 90.7,
       "tier": "Trending Rocket",
       "topics": [
@@ -382,7 +382,7 @@
         "compiler",
         "dsl"
       ],
-      "pushed_at": "2026-11-30"
+      "pushed_at": "2026-12-01"
     },
     {
       "rank": 5,
@@ -391,10 +391,10 @@
       "description": "FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust",
       "format": "Shorts & Automation (FFmpeg)",
       "language": "Rust",
-      "stars": 19304,
-      "forks": 7704,
-      "velocity": 313.92,
-      "score": 89.9,
+      "stars": 19348,
+      "forks": 7713,
+      "velocity": 309.56,
+      "score": 90.0,
       "tier": "Trending Rocket",
       "topics": [
         "art",
@@ -404,7 +404,7 @@
         "video-editor",
         "video-processing"
       ],
-      "pushed_at": "2026-11-30"
+      "pushed_at": "2026-12-01"
     },
     {
       "rank": 6,
@@ -413,9 +413,9 @@
       "description": "🎥      Make videos programmatically with React",
       "format": "React Code-to-Video (Remotion)",
       "language": "TypeScript",
-      "stars": 76828,
-      "forks": 6620,
-      "velocity": 32.68,
+      "stars": 77074,
+      "forks": 6656,
+      "velocity": 32.77,
       "score": 89.5,
       "tier": "Industry Standard",
       "topics": [
@@ -423,19 +423,19 @@
         "react",
         "video"
       ],
-      "pushed_at": "2026-11-30"
+      "pushed_at": "2026-12-01"
     },
     {
       "rank": 7,
       "full_name": "jub0t/Concat",
       "url": "https://github.com/jub0t/Concat",
-      "description": "The open-source CapCut alternative.",
+      "description": "The open-source CapCut & Edits alternative.",
       "format": "Shorts & Automation (FFmpeg)",
       "language": "Rust",
-      "stars": 23659,
-      "forks": 2904,
-      "velocity": 243.18,
-      "score": 89.2,
+      "stars": 23933,
+      "forks": 2948,
+      "velocity": 243.47,
+      "score": 89.3,
       "tier": "Trending Rocket",
       "topics": [
         "ffmpeg",
@@ -445,7 +445,7 @@
         "offline-first",
         "open-source-video-editor"
       ],
-      "pushed_at": "2026-11-30"
+      "pushed_at": "2026-12-01"
     },
     {
       "rank": 8,
@@ -454,9 +454,9 @@
       "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
       "format": "React Code-to-Video (Remotion)",
       "language": "TypeScript",
-      "stars": 23824,
-      "forks": 2154,
-      "velocity": 177.03,
+      "stars": 24050,
+      "forks": 2169,
+      "velocity": 177.38,
       "score": 88.8,
       "tier": "Trending Rocket",
       "topics": [
@@ -476,9 +476,9 @@
       "description": "短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infinite canvas, AI agents, storyboar",
       "format": "Shorts & Automation (FFmpeg)",
       "language": "TypeScript",
-      "stars": 23314,
-      "forks": 4262,
-      "velocity": 76.28,
+      "stars": 23421,
+      "forks": 4293,
+      "velocity": 76.38,
       "score": 87.3,
       "tier": "Trending Rocket",
       "topics": [
@@ -498,10 +498,10 @@
       "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
       "format": "Shorts & Automation (FFmpeg)",
       "language": "Python",
-      "stars": 15046,
-      "forks": 2177,
-      "velocity": 464.58,
-      "score": 87.1,
+      "stars": 15407,
+      "forks": 2230,
+      "velocity": 461.35,
+      "score": 87.2,
       "tier": "Trending Rocket",
       "topics": [
         "agent-skills",
@@ -520,10 +520,10 @@
       "description": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
       "format": "Generative AI Video",
       "language": "JavaScript",
-      "stars": 37077,
-      "forks": 7099,
-      "velocity": 28.49,
-      "score": 86.4,
+      "stars": 37288,
+      "forks": 7139,
+      "velocity": 28.63,
+      "score": 86.5,
       "tier": "Industry Standard",
       "topics": [
         "ai-image-generation",
@@ -533,7 +533,7 @@
         "image-to-video",
         "invideo-alternative"
       ],
-      "pushed_at": "2026-11-30"
+      "pushed_at": "2026-12-01"
     },
     {
       "rank": 12,
@@ -542,10 +542,10 @@
       "description": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic vid",
       "format": "Shorts & Automation (FFmpeg)",
       "language": "TypeScript",
-      "stars": 17877,
-      "forks": 1794,
-      "velocity": 87.78,
-      "score": 85.5,
+      "stars": 18165,
+      "forks": 1808,
+      "velocity": 88.75,
+      "score": 85.6,
       "tier": "Trending Rocket",
       "topics": [
         "agent-skills",
@@ -555,7 +555,7 @@
         "claude-code",
         "codex"
       ],
-      "pushed_at": "2026-12-01"
+      "pushed_at": "2026-12-02"
     },
     {
       "rank": 13,
@@ -564,10 +564,10 @@
       "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "format": "Shorts & Automation (FFmpeg)",
       "language": "Python",
-      "stars": 13041,
-      "forks": 1038,
-      "velocity": 147.43,
-      "score": 85.2,
+      "stars": 13396,
+      "forks": 1064,
+      "velocity": 149.73,
+      "score": 85.4,
       "tier": "Trending Rocket",
       "topics": [
         "agent-skills",
@@ -586,9 +586,9 @@
       "description": "You built it. Now brag. Turn the project you just created into a short, shareable launch video with one command.",
       "format": "Web / HTML-to-Video",
       "language": "Python",
-      "stars": 23026,
-      "forks": 1785,
-      "velocity": 137.68,
+      "stars": 23091,
+      "forks": 1788,
+      "velocity": 137.24,
       "score": 84.9,
       "tier": "Trending Rocket",
       "topics": [
@@ -608,9 +608,9 @@
       "description": "A community-maintained Python framework for creating mathematical animations.",
       "format": "Explainer Animation (Manim)",
       "language": "Python",
-      "stars": 43165,
-      "forks": 3454,
-      "velocity": 18.08,
+      "stars": 43201,
+      "forks": 3461,
+      "velocity": 18.09,
       "score": 84.3,
       "tier": "Industry Standard",
       "topics": [
@@ -624,35 +624,15 @@
     },
     {
       "rank": 16,
-      "full_name": "3b1b/manim",
-      "url": "https://github.com/3b1b/manim",
-      "description": "Animation engine for explanatory math videos",
-      "format": "Explainer Animation (Manim)",
-      "language": "Python",
-      "stars": 97125,
-      "forks": 7959,
-      "velocity": 22.74,
-      "score": 82.4,
-      "tier": "Industry Standard",
-      "topics": [
-        "3b1b-videos",
-        "animation",
-        "explanatory-math-videos",
-        "python"
-      ],
-      "pushed_at": "2026-09-09"
-    },
-    {
-      "rank": 17,
       "full_name": "kaomei/stickman-video-director",
       "url": "https://github.com/kaomei/stickman-video-director",
       "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
       "format": "Shorts & Automation (FFmpeg)",
       "language": "JavaScript",
-      "stars": 9315,
-      "forks": 1581,
-      "velocity": 77.79,
-      "score": 82.4,
+      "stars": 9494,
+      "forks": 1611,
+      "velocity": 78.63,
+      "score": 82.6,
       "tier": "Trending Rocket",
       "topics": [
         "agent-skills",
@@ -665,15 +645,35 @@
       "pushed_at": "2026-11-30"
     },
     {
+      "rank": 17,
+      "full_name": "3b1b/manim",
+      "url": "https://github.com/3b1b/manim",
+      "description": "Animation engine for explanatory math videos",
+      "format": "Explainer Animation (Manim)",
+      "language": "Python",
+      "stars": 97160,
+      "forks": 7957,
+      "velocity": 22.74,
+      "score": 82.4,
+      "tier": "Industry Standard",
+      "topics": [
+        "3b1b-videos",
+        "animation",
+        "explanatory-math-videos",
+        "python"
+      ],
+      "pushed_at": "2026-09-09"
+    },
+    {
       "rank": 18,
       "full_name": "shinyobjectz/raea",
       "url": "https://github.com/shinyobjectz/raea",
       "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
       "format": "Video Tools & Skills",
       "language": "TypeScript",
-      "stars": 5557,
-      "forks": 442,
-      "velocity": 128.32,
+      "stars": 5587,
+      "forks": 446,
+      "velocity": 126.07,
       "score": 80.3,
       "tier": "Trending Rocket",
       "topics": [
@@ -684,7 +684,7 @@
         "bevy",
         "claude-code"
       ],
-      "pushed_at": "2026-11-30"
+      "pushed_at": "2026-12-02"
     },
     {
       "rank": 19,
@@ -693,9 +693,9 @@
       "description": "Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU speed from $12/mo. MCP s",
       "format": "Shorts & Automation (FFmpeg)",
       "language": "Python",
-      "stars": 10123,
-      "forks": 2165,
-      "velocity": 29.21,
+      "stars": 10166,
+      "forks": 2173,
+      "velocity": 29.25,
       "score": 79.9,
       "tier": "Rising Skill / Gem",
       "topics": [
@@ -715,9 +715,9 @@
       "description": "\"ViMax: Agentic Video Generation (Director, Screenwriter, Producer, and Video Generator All-in-One)\"",
       "format": "Generative AI Video",
       "language": "Python",
-      "stars": 13072,
-      "forks": 1979,
-      "velocity": 21.41,
+      "stars": 13080,
+      "forks": 1981,
+      "velocity": 21.39,
       "score": 79.7,
       "tier": "Rising Skill / Gem",
       "topics": [
@@ -733,9 +733,9 @@
       "description": "Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents",
       "format": "Video Tools & Skills",
       "language": "TypeScript",
-      "stars": 14612,
-      "forks": 1651,
-      "velocity": 20.47,
+      "stars": 14624,
+      "forks": 1649,
+      "velocity": 20.45,
       "score": 79.6,
       "tier": "Rising Skill / Gem",
       "topics": [
@@ -755,9 +755,9 @@
       "description": "Make videos on the computer you already own. FreeVideo runs MiniMax H3 in as little as 8 GB of VRAM and 16 GB of RAM, and adapts its acceleration path to your hardware.",
       "format": "Generative AI Video",
       "language": "Python",
-      "stars": 5568,
-      "forks": 781,
-      "velocity": 71.23,
+      "stars": 5643,
+      "forks": 790,
+      "velocity": 71.27,
       "score": 79.2,
       "tier": "Trending Rocket",
       "topics": [
@@ -766,7 +766,7 @@
         "minimax-h3",
         "video-generation"
       ],
-      "pushed_at": "2026-11-30"
+      "pushed_at": "2026-12-02"
     },
     {
       "rank": 23,
@@ -775,9 +775,9 @@
       "description": "开源 AI短剧生成与短剧制作工作台，支持剧本拆解、短剧分镜、角色一致性管理和视频生成。Open-source AI short drama studio for storyboarding and video generation.",
       "format": "Shorts & Automation (FFmpeg)",
       "language": "Python",
-      "stars": 7476,
-      "forks": 1285,
-      "velocity": 27.72,
+      "stars": 7506,
+      "forks": 1289,
+      "velocity": 27.73,
       "score": 77.8,
       "tier": "Trending Rocket",
       "topics": [
@@ -796,10 +796,10 @@
       "description": "Record your screen, ship a demo. Free and open-source, GPU-accelerated, no watermarks, no subscriptions. Windows, macOS, Linux. Actively maintained.",
       "format": "Shorts & Automation (FFmpeg)",
       "language": "TypeScript",
-      "stars": 8455,
-      "forks": 577,
-      "velocity": 32.32,
-      "score": 77.6,
+      "stars": 8570,
+      "forks": 583,
+      "velocity": 32.63,
+      "score": 77.7,
       "tier": "Trending Rocket",
       "topics": [
         "cross-platform",
@@ -809,7 +809,7 @@
         "product-demo",
         "rust"
       ],
-      "pushed_at": "2026-11-30"
+      "pushed_at": "2026-12-01"
     },
     {
       "rank": 25,
@@ -818,9 +818,9 @@
       "description": "A framework for efficient model inference with omni-modality models",
       "format": "Generative AI Video",
       "language": "Python",
-      "stars": 8036,
-      "forks": 2245,
-      "velocity": 18.02,
+      "stars": 8061,
+      "forks": 2256,
+      "velocity": 18.03,
       "score": 77.5,
       "tier": "Rising Skill / Gem",
       "topics": [
@@ -839,10 +839,10 @@
       "url": "https://github.com/dramaclaw/dramaclaw",
       "description": "A general-purpose AIGC video engine: script to finished film in one pipeline — dramas, ads, product videos, otome games, and more. | 通用 AIGC 视频引擎 —— 从剧本到成片一条流水线，漫剧、广告、电商、乙游皆可",
       "format": "Video Tools & Skills",
-      "language": "TypeScript",
-      "stars": 7267,
-      "forks": 1007,
-      "velocity": 29.2,
+      "language": "Python",
+      "stars": 7278,
+      "forks": 1008,
+      "velocity": 29.13,
       "score": 77.5,
       "tier": "Trending Rocket",
       "topics": [
@@ -853,7 +853,7 @@
         "aigc-pipeline",
         "content-creation"
       ],
-      "pushed_at": "2026-11-30"
+      "pushed_at": "2026-12-01"
     },
     {
       "rank": 27,
@@ -862,9 +862,9 @@
       "description": "🚀 AI 全自动短视频引擎 | AI Fully Automated Short Video Engine",
       "format": "Shorts & Automation (FFmpeg)",
       "language": "Python",
-      "stars": 30635,
-      "forks": 4444,
-      "velocity": 78.8,
+      "stars": 30655,
+      "forks": 4445,
+      "velocity": 78.64,
       "score": 77.4,
       "tier": "Trending Rocket",
       "topics": [
@@ -883,9 +883,9 @@
       "description": "AI Agent 驱动的开源可自部署视频工作台：将小说与剧本转为角色、场景、道具资产、分镜、视频和剪映草稿，支持跨镜头一致性、多供应商与费用追踪 | Self-hosted AI video workspace for stories, storyboards and short-form video production",
       "format": "Shorts & Automation (FFmpeg)",
       "language": "Python",
-      "stars": 6936,
-      "forks": 1381,
-      "velocity": 23.38,
+      "stars": 6968,
+      "forks": 1385,
+      "velocity": 23.4,
       "score": 77.1,
       "tier": "Trending Rocket",
       "topics": [
@@ -896,7 +896,7 @@
         "capcut",
         "claude-agent-sdk"
       ],
-      "pushed_at": "2026-11-30"
+      "pushed_at": "2026-12-01"
     },
     {
       "rank": 29,
@@ -905,9 +905,9 @@
       "description": "首家工业级全流程 AI 影视生产平台。Industry-first professional AI Agent platform for controllable film & video production. From shorts to live-action with Hollywood-standard workflows.",
       "format": "Shorts & Automation (FFmpeg)",
       "language": "TypeScript",
-      "stars": 15019,
-      "forks": 3246,
-      "velocity": 48.05,
+      "stars": 15024,
+      "forks": 3247,
+      "velocity": 47.91,
       "score": 76.7,
       "tier": "Trending Rocket",
       "topics": [
@@ -927,9 +927,9 @@
       "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
       "format": "Generative AI Video",
       "language": "Python",
-      "stars": 19060,
-      "forks": 2582,
-      "velocity": 38.84,
+      "stars": 19088,
+      "forks": 2590,
+      "velocity": 38.82,
       "score": 76.5,
       "tier": "Top Video Tool",
       "topics": [
@@ -945,10 +945,10 @@
       "description": "SANA & Sol: Efficient Generative Models and Full-Stack Training & Inference Engines for Image, Video, World Modeling and Robotics",
       "format": "Generative AI Video",
       "language": "Python",
-      "stars": 9932,
-      "forks": 819,
+      "stars": 9945,
+      "forks": 820,
       "velocity": 12.73,
-      "score": 75.5,
+      "score": 75.6,
       "tier": "Rising Skill / Gem",
       "topics": [
         "diffusion",
@@ -958,7 +958,7 @@
         "pytorch",
         "reinforcement-learning"
       ],
-      "pushed_at": "2026-11-30"
+      "pushed_at": "2026-12-01"
     },
     {
       "rank": 32,
@@ -967,9 +967,9 @@
       "description": "Topic in, narrated explainer video out. A Claude Code / Codex skill that turns any topic into a black-canvas motion-graphics explainer video with TTS voiceover, subtitles and a chapter progress bar. Chinese or English; e",
       "format": "Shorts & Automation (FFmpeg)",
       "language": "TypeScript",
-      "stars": 3760,
-      "forks": 477,
-      "velocity": 45.12,
+      "stars": 3781,
+      "forks": 480,
+      "velocity": 44.82,
       "score": 75.4,
       "tier": "Trending Rocket",
       "topics": [
@@ -989,9 +989,9 @@
       "description": "Official repository for LTX-Video",
       "format": "Generative AI Video",
       "language": "Python",
-      "stars": 11550,
-      "forks": 1267,
-      "velocity": 15.6,
+      "stars": 11571,
+      "forks": 1271,
+      "velocity": 15.61,
       "score": 74.5,
       "tier": "Rising Skill / Gem",
       "topics": [
@@ -1011,10 +1011,10 @@
       "description": "Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video. 180 repos by type, each security-graded. English / 中文.",
       "format": "Web / HTML-to-Video",
       "language": "Multi",
-      "stars": 3125,
-      "forks": 300,
-      "velocity": 48.16,
-      "score": 74.3,
+      "stars": 3197,
+      "forks": 305,
+      "velocity": 48.51,
+      "score": 74.4,
       "tier": "Trending Rocket",
       "topics": [
         "agent-skills",
@@ -1033,8 +1033,8 @@
       "description": "🎬 Open-source, self-hosted AI agent that runs a YouTube channel end to end: researches topics, writes scripts, generates narration, visuals and video, optimizes SEO, and publishes after your approval, then learns from an",
       "format": "Video Tools & Skills",
       "language": "JavaScript",
-      "stars": 5456,
-      "forks": 1728,
+      "stars": 5470,
+      "forks": 1733,
       "velocity": 11.53,
       "score": 74.1,
       "tier": "Rising Skill / Gem",
@@ -1050,15 +1050,37 @@
     },
     {
       "rank": 36,
+      "full_name": "0xsline/OpenChatCut",
+      "url": "https://github.com/0xsline/OpenChatCut",
+      "description": "Open-source, local-first conversational AI video editor with a professional multi-track timeline, Agent Skills, MCP integration, and Remotion rendering.",
+      "format": "React Code-to-Video (Remotion)",
+      "language": "TypeScript",
+      "stars": 3443,
+      "forks": 527,
+      "velocity": 24.6,
+      "score": 73.2,
+      "tier": "Trending Rocket",
+      "topics": [
+        "agent-skills",
+        "agentic-ai",
+        "ai-agent",
+        "ai-video-editor",
+        "capcut",
+        "chatcut"
+      ],
+      "pushed_at": "2026-12-01"
+    },
+    {
+      "rank": 37,
       "full_name": "DozenTwelve/Papermorph",
       "url": "https://github.com/DozenTwelve/Papermorph",
       "description": "An AI skill that turns books into animated, narrated, interactive web experiences",
       "format": "Video Tools & Skills",
       "language": "JavaScript",
-      "stars": 2477,
-      "forks": 333,
-      "velocity": 41.99,
-      "score": 73.1,
+      "stars": 2523,
+      "forks": 337,
+      "velocity": 42.05,
+      "score": 73.2,
       "tier": "Trending Rocket",
       "topics": [
         "ai-agents",
@@ -1068,18 +1090,18 @@
         "claude-code",
         "claude-skills"
       ],
-      "pushed_at": "2026-11-30"
+      "pushed_at": "2026-12-01"
     },
     {
-      "rank": 37,
+      "rank": 38,
       "full_name": "Anil-matcha/AI-Youtube-Shorts-Generator",
       "url": "https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator",
       "description": "Open-source alternative to Opus Clip, Vidyo.ai, Klap & SubMagic. Turn long-form YouTube videos into viral 9:16 shorts using LLM highlight detection, Whisper transcription, and auto vertical cropping — free, no watermarks",
       "format": "Shorts & Automation (FFmpeg)",
       "language": "Python",
-      "stars": 6651,
+      "stars": 6678,
       "forks": 1223,
-      "velocity": 7.51,
+      "velocity": 7.53,
       "score": 72.9,
       "tier": "Rising Skill / Gem",
       "topics": [
@@ -1093,15 +1115,15 @@
       "pushed_at": "2026-11-30"
     },
     {
-      "rank": 38,
+      "rank": 39,
       "full_name": "LearnPrompt/awesome-seedance",
       "url": "https://github.com/LearnPrompt/awesome-seedance",
       "description": "🎬 Evidence-led Seedance 2.5 / 2.0 prompt library: 1000+ cases traced to original posts, 490+ cross-model retest runs, 27 copy-ready templates, 80+ installable AI-video Skills. Synced daily from goodcase.ai. EN / 中文 / 日本語",
       "format": "Generative AI Video",
       "language": "JavaScript",
-      "stars": 2710,
-      "forks": 405,
-      "velocity": 28.12,
+      "stars": 2724,
+      "forks": 406,
+      "velocity": 27.97,
       "score": 72.4,
       "tier": "Trending Rocket",
       "topics": [
@@ -1112,18 +1134,18 @@
         "awesome-list",
         "bytedance"
       ],
-      "pushed_at": "2026-11-30"
+      "pushed_at": "2026-12-01"
     },
     {
-      "rank": 39,
+      "rank": 40,
       "full_name": "nexu-io/html-video",
       "url": "https://github.com/nexu-io/html-video",
       "description": "Programmatic video for coding agents — HTML to video on your laptop. Turn HTML, CSS & data into real MP4s with pluggable render engines, 21 templates, AI soundtrack. Apache-2.0, no per-render fees. An official project by",
       "format": "Web / HTML-to-Video",
       "language": "HTML",
-      "stars": 4958,
-      "forks": 598,
-      "velocity": 26.38,
+      "stars": 4965,
+      "forks": 602,
+      "velocity": 26.27,
       "score": 72.0,
       "tier": "Trending Rocket",
       "topics": [
@@ -1137,15 +1159,15 @@
       "pushed_at": "2026-11-17"
     },
     {
-      "rank": 40,
+      "rank": 41,
       "full_name": "Tencent-Hunyuan/HunyuanVideo",
       "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
       "description": "HunyuanVideo: A Systematic Framework For Large Video Generation Model",
       "format": "Generative AI Video",
       "language": "Python",
-      "stars": 12850,
-      "forks": 1415,
-      "velocity": 17.54,
+      "stars": 12859,
+      "forks": 1417,
+      "velocity": 17.53,
       "score": 71.4,
       "tier": "Rising Skill / Gem",
       "topics": [
@@ -1156,15 +1178,15 @@
       "pushed_at": "2026-10-08"
     },
     {
-      "rank": 41,
+      "rank": 42,
       "full_name": "Vincentwei1021/video-talkcraft",
       "url": "https://github.com/Vincentwei1021/video-talkcraft",
       "description": "Agent skill that turns Claude Code / Codex into a motion-design studio for voiceover-driven explainer videos — word-level voiceover sync, 109 motion recipe cards, an anti-slideshow camera system, Remotion rendering.",
       "format": "React Code-to-Video (Remotion)",
       "language": "HTML",
-      "stars": 2626,
-      "forks": 264,
-      "velocity": 26.17,
+      "stars": 2638,
+      "forks": 265,
+      "velocity": 26.03,
       "score": 71.4,
       "tier": "Trending Rocket",
       "topics": [
@@ -1178,14 +1200,36 @@
       "pushed_at": "2026-11-29"
     },
     {
-      "rank": 42,
+      "rank": 43,
+      "full_name": "modelscope/FunClip",
+      "url": "https://github.com/modelscope/FunClip",
+      "description": "FunASR-powered video transcription, subtitle generation, and LLM-assisted clipping tool with a local Gradio UI.",
+      "format": "Shorts & Automation (FFmpeg)",
+      "language": "Python",
+      "stars": 6660,
+      "forks": 792,
+      "velocity": 5.14,
+      "score": 70.9,
+      "tier": "Rising Skill / Gem",
+      "topics": [
+        "ai-tools",
+        "ai-video-editing",
+        "asr",
+        "auto-subtitles",
+        "chinese",
+        "content-creation"
+      ],
+      "pushed_at": "2026-12-02"
+    },
+    {
+      "rank": 44,
       "full_name": "promptslab/Awesome-Prompt-Engineering",
       "url": "https://github.com/promptslab/Awesome-Prompt-Engineering",
       "description": "This repository contains a hand-curated resources for Prompt Engineering with a focus on Generative Pre-trained Transformer (GPT), ChatGPT, PaLM etc",
       "format": "Generative AI Video",
       "language": "TypeScript",
-      "stars": 6462,
-      "forks": 813,
+      "stars": 6465,
+      "forks": 814,
       "velocity": 4.65,
       "score": 70.5,
       "tier": "Rising Skill / Gem",
@@ -1200,36 +1244,14 @@
       "pushed_at": "2026-11-30"
     },
     {
-      "rank": 43,
-      "full_name": "0xsline/OpenChatCut",
-      "url": "https://github.com/0xsline/OpenChatCut",
-      "description": "Open-source, local-first conversational AI video editor with a professional multi-track timeline, Agent Skills, MCP integration, and Remotion rendering.",
-      "format": "React Code-to-Video (Remotion)",
-      "language": "TypeScript",
-      "stars": 3423,
-      "forks": 523,
-      "velocity": 24.64,
-      "score": 70.2,
-      "tier": "Trending Rocket",
-      "topics": [
-        "agent-skills",
-        "agentic-ai",
-        "ai-agent",
-        "ai-video-editor",
-        "capcut",
-        "chatcut"
-      ],
-      "pushed_at": "2026-11-12"
-    },
-    {
-      "rank": 44,
+      "rank": 45,
       "full_name": "hao-ai-lab/FastVideo",
       "url": "https://github.com/hao-ai-lab/FastVideo",
       "description": "A unified inference and post-training framework for accelerated video generation.",
       "format": "Generative AI Video",
       "language": "Python",
-      "stars": 4864,
-      "forks": 531,
+      "stars": 4866,
+      "forks": 532,
       "velocity": 6.33,
       "score": 69.9,
       "tier": "Rising Skill / Gem",
@@ -1241,34 +1263,56 @@
         "post-training",
         "video-generation"
       ],
-      "pushed_at": "2026-11-26"
+      "pushed_at": "2026-12-01"
     },
     {
-      "rank": 45,
+      "rank": 46,
       "full_name": "hpcaitech/Open-Sora",
       "url": "https://github.com/hpcaitech/Open-Sora",
       "description": "Open-Sora: Democratizing Efficient Video Production for All",
       "format": "Generative AI Video",
       "language": "Python",
-      "stars": 29969,
-      "forks": 3113,
-      "velocity": 29.53,
+      "stars": 29973,
+      "forks": 3114,
+      "velocity": 29.5,
       "score": 69.5,
       "tier": "Industry Standard",
       "topics": [],
       "pushed_at": "2026-04-09"
     },
     {
-      "rank": 46,
+      "rank": 47,
+      "full_name": "showlab/Awesome-Video-Diffusion",
+      "url": "https://github.com/showlab/Awesome-Video-Diffusion",
+      "description": "A curated list of recent diffusion models for video generation, editing, and various other applications.",
+      "format": "Shorts & Automation (FFmpeg)",
+      "language": "Multi",
+      "stars": 5855,
+      "forks": 389,
+      "velocity": 4.42,
+      "score": 68.9,
+      "tier": "Rising Skill / Gem",
+      "topics": [
+        "awesome",
+        "diffusion-models",
+        "motion-customization",
+        "video-editing",
+        "video-generation",
+        "video-generation-evaluation"
+      ],
+      "pushed_at": "2026-12-01"
+    },
+    {
+      "rank": 48,
       "full_name": "digitalsamba/agent-video-toolkit",
       "url": "https://github.com/digitalsamba/agent-video-toolkit",
       "description": "Make videos with your coding agent: script, AI voiceover, music, video clips and render, on open-source models that cost cents",
       "format": "Video Tools & Skills",
       "language": "Python",
-      "stars": 2883,
-      "forks": 493,
-      "velocity": 8.09,
-      "score": 68.7,
+      "stars": 2919,
+      "forks": 498,
+      "velocity": 8.17,
+      "score": 68.8,
       "tier": "Rising Skill / Gem",
       "topics": [
         "agent-skills",
@@ -1278,18 +1322,18 @@
         "claude",
         "claude-code"
       ],
-      "pushed_at": "2026-11-30"
+      "pushed_at": "2026-12-01"
     },
     {
-      "rank": 47,
+      "rank": 49,
       "full_name": "WyattBlue/auto-editor",
       "url": "https://github.com/WyattBlue/auto-editor",
       "description": "Effort free video editing!",
       "format": "Shorts & Automation (FFmpeg)",
       "language": "Nim",
-      "stars": 6240,
-      "forks": 796,
-      "velocity": 2.59,
+      "stars": 6258,
+      "forks": 797,
+      "velocity": 2.6,
       "score": 68.4,
       "tier": "Rising Skill / Gem",
       "topics": [
@@ -1303,38 +1347,16 @@
       "pushed_at": "2026-11-30"
     },
     {
-      "rank": 48,
-      "full_name": "modelscope/FunClip",
-      "url": "https://github.com/modelscope/FunClip",
-      "description": "FunASR-powered video transcription, subtitle generation, and LLM-assisted clipping tool with a local Gradio UI.",
-      "format": "Shorts & Automation (FFmpeg)",
-      "language": "Python",
-      "stars": 6653,
-      "forks": 793,
-      "velocity": 5.14,
-      "score": 67.9,
-      "tier": "Rising Skill / Gem",
-      "topics": [
-        "ai-tools",
-        "ai-video-editing",
-        "asr",
-        "auto-subtitles",
-        "chinese",
-        "content-creation"
-      ],
-      "pushed_at": "2026-11-01"
-    },
-    {
-      "rank": 49,
+      "rank": 50,
       "full_name": "Leonxlnx/cinetic",
       "url": "https://github.com/Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "format": "React Code-to-Video (Remotion)",
       "language": "TypeScript",
-      "stars": 1577,
-      "forks": 102,
-      "velocity": 24.99,
-      "score": 67.9,
+      "stars": 1636,
+      "forks": 109,
+      "velocity": 25.52,
+      "score": 68.2,
       "tier": "Trending Rocket",
       "topics": [
         "agent-skills",
@@ -1347,15 +1369,15 @@
       "pushed_at": "2026-11-29"
     },
     {
-      "rank": 50,
+      "rank": 51,
       "full_name": "Wan-Video/Wan2.1",
       "url": "https://github.com/Wan-Video/Wan2.1",
       "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
       "format": "Generative AI Video",
       "language": "Python",
-      "stars": 17532,
-      "forks": 4134,
-      "velocity": 27.24,
+      "stars": 17540,
+      "forks": 4143,
+      "velocity": 27.21,
       "score": 67.7,
       "tier": "Top Video Tool",
       "topics": [
@@ -1365,13 +1387,13 @@
       "pushed_at": "2026-03-05"
     },
     {
-      "rank": 51,
+      "rank": 52,
       "full_name": "OpenShot/openshot-qt",
       "url": "https://github.com/OpenShot/openshot-qt",
       "description": "OpenShot Video Editor is an award-winning free and open-source video editor for Linux, Mac, and Windows, and is dedicated to delivering high quality video editing and animation solutions to the world.",
       "format": "Shorts & Automation (FFmpeg)",
       "language": "Python",
-      "stars": 6863,
+      "stars": 6867,
       "forks": 865,
       "velocity": 1.63,
       "score": 67.3,
@@ -1387,13 +1409,13 @@
       "pushed_at": "2026-11-29"
     },
     {
-      "rank": 52,
+      "rank": 53,
       "full_name": "tmoroney/auto-subs",
       "url": "https://github.com/tmoroney/auto-subs",
       "description": "On-device subtitle generation that connects directly to DaVinci Resolve, Premiere, and After Effects.",
       "format": "Shorts & Automation (FFmpeg)",
       "language": "TypeScript",
-      "stars": 4639,
+      "stars": 4643,
       "forks": 337,
       "velocity": 3.42,
       "score": 66.9,
@@ -1406,18 +1428,40 @@
         "premiere",
         "resolve"
       ],
-      "pushed_at": "2026-12-01"
+      "pushed_at": "2026-12-02"
     },
     {
-      "rank": 53,
+      "rank": 54,
+      "full_name": "iart-ai/motion-skills",
+      "url": "https://github.com/iart-ai/motion-skills",
+      "description": "56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 19 installable packs. By iart.ai, the AI motion age",
+      "format": "Explainer Animation (Manim)",
+      "language": "HTML",
+      "stars": 2507,
+      "forks": 276,
+      "velocity": 15.42,
+      "score": 66.5,
+      "tier": "Trending Rocket",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-animation",
+        "claude-code",
+        "claude-skills",
+        "codex"
+      ],
+      "pushed_at": "2026-11-18"
+    },
+    {
+      "rank": 55,
       "full_name": "KlingAIResearch/LivePortrait",
       "url": "https://github.com/KlingAIResearch/LivePortrait",
       "description": "Bring portraits to life!",
       "format": "AI Avatar & Lip-Sync",
       "language": "Python",
-      "stars": 19634,
-      "forks": 2057,
-      "velocity": 22.3,
+      "stars": 19647,
+      "forks": 2059,
+      "velocity": 22.29,
       "score": 66.4,
       "tier": "Top Video Tool",
       "topics": [
@@ -1429,15 +1473,15 @@
       "pushed_at": "2026-06-01"
     },
     {
-      "rank": 54,
+      "rank": 56,
       "full_name": "duixcom/Duix-Avatar",
       "url": "https://github.com/duixcom/Duix-Avatar",
       "description": "🚀 Truly open-source AI avatar(digital human) toolkit for offline video generation and digital human cloning.",
       "format": "AI Avatar & Lip-Sync",
       "language": "C",
-      "stars": 16506,
-      "forks": 2824,
-      "velocity": 23.35,
+      "stars": 16522,
+      "forks": 2826,
+      "velocity": 23.34,
       "score": 66.4,
       "tier": "Top Video Tool",
       "topics": [
@@ -1451,37 +1495,15 @@
       "pushed_at": "2026-04-21"
     },
     {
-      "rank": 55,
-      "full_name": "iart-ai/motion-skills",
-      "url": "https://github.com/iart-ai/motion-skills",
-      "description": "56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 19 installable packs. By iart.ai, the AI motion age",
-      "format": "Explainer Animation (Manim)",
-      "language": "HTML",
-      "stars": 2465,
-      "forks": 271,
-      "velocity": 15.26,
-      "score": 66.3,
-      "tier": "Trending Rocket",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "ai-animation",
-        "claude-code",
-        "claude-skills",
-        "codex"
-      ],
-      "pushed_at": "2026-11-18"
-    },
-    {
-      "rank": 56,
+      "rank": 57,
       "full_name": "xhongc/ai_story",
       "url": "https://github.com/xhongc/ai_story",
       "description": "AI视频, AI动漫,AI 短剧,AI漫剧自动化生成工具",
       "format": "Shorts & Automation (FFmpeg)",
       "language": "Python",
-      "stars": 2151,
-      "forks": 396,
-      "velocity": 5.55,
+      "stars": 2161,
+      "forks": 397,
+      "velocity": 5.56,
       "score": 66.0,
       "tier": "Rising Skill / Gem",
       "topics": [
@@ -1495,15 +1517,15 @@
       "pushed_at": "2026-11-26"
     },
     {
-      "rank": 57,
+      "rank": 58,
       "full_name": "Alisa0808/vox-director",
       "url": "https://github.com/Alisa0808/vox-director",
       "description": "Turn one topic into a finished Vox-style paper-collage explainer/ad video — automated end to end on Atlas Cloud + ffmpeg. An agent skill.",
       "format": "Shorts & Automation (FFmpeg)",
       "language": "Python",
-      "stars": 3317,
-      "forks": 434,
-      "velocity": 23.13,
+      "stars": 3337,
+      "forks": 437,
+      "velocity": 23.11,
       "score": 65.6,
       "tier": "Trending Rocket",
       "topics": [
@@ -1517,15 +1539,15 @@
       "pushed_at": "2026-10-05"
     },
     {
-      "rank": 58,
+      "rank": 59,
       "full_name": "Remocn/remocn",
       "url": "https://github.com/Remocn/remocn",
       "description": "Production-ready animations, transitions, backgrounds, and scenes for Remotion",
       "format": "React Code-to-Video (Remotion)",
       "language": "TypeScript",
-      "stars": 2046,
+      "stars": 2067,
       "forks": 127,
-      "velocity": 8.63,
+      "velocity": 8.68,
       "score": 65.6,
       "tier": "Trending Rocket",
       "topics": [
@@ -1539,16 +1561,16 @@
       "pushed_at": "2026-11-30"
     },
     {
-      "rank": 59,
+      "rank": 60,
       "full_name": "ai-boost/awesome-image-video-prompts",
       "url": "https://github.com/ai-boost/awesome-image-video-prompts",
       "description": "Copy-ready prompts for the leading AI video and image models, each with its real output and source. Plus agent recipes for editing video.",
       "format": "Shorts & Automation (FFmpeg)",
       "language": "Python",
-      "stars": 3617,
-      "forks": 257,
-      "velocity": 3.24,
-      "score": 65.4,
+      "stars": 3648,
+      "forks": 259,
+      "velocity": 3.26,
+      "score": 65.5,
       "tier": "Rising Skill / Gem",
       "topics": [
         "agents",
@@ -1558,18 +1580,18 @@
         "awesome-list",
         "ffmpeg"
       ],
-      "pushed_at": "2026-11-29"
+      "pushed_at": "2026-12-01"
     },
     {
-      "rank": 60,
+      "rank": 61,
       "full_name": "Agents365-ai/video-podcast-maker",
       "url": "https://github.com/Agents365-ai/video-podcast-maker",
       "description": "Topic → 4K narrated video for coding agents. v5.3.0: local TTS (edge free + azure, no external engine), manifest-based Asset Engine, Remotion composition, cost-gated AI generation, Bilibili/YouTube/Xiaohongshu/Douyin/WeC",
       "format": "React Code-to-Video (Remotion)",
       "language": "Python",
-      "stars": 1738,
+      "stars": 1739,
       "forks": 183,
-      "velocity": 6.05,
+      "velocity": 6.03,
       "score": 64.3,
       "tier": "Trending Rocket",
       "topics": [
@@ -1583,7 +1605,7 @@
       "pushed_at": "2026-11-29"
     },
     {
-      "rank": 61,
+      "rank": 62,
       "full_name": "FurkanGozukara/Stable-Diffusion",
       "url": "https://github.com/FurkanGozukara/Stable-Diffusion",
       "description": "FLUX, Stable Diffusion, SDXL, SD3, LoRA, Fine Tuning, DreamBooth, Training, Automatic1111, Forge WebUI, SwarmUI, DeepFake, TTS, Animation, Text To Video, Tutorials, Guides, Lectures, Courses, ComfyUI, Google Colab, RunPo",
@@ -1605,38 +1627,16 @@
       "pushed_at": "2026-11-29"
     },
     {
-      "rank": 62,
-      "full_name": "PKU-YuanGroup/Helios",
-      "url": "https://github.com/PKU-YuanGroup/Helios",
-      "description": "[TPAMI 2026🔥] Helios: Real Real-Time Long Video Generation Model",
-      "format": "Generative AI Video",
-      "language": "Python",
-      "stars": 2289,
-      "forks": 207,
-      "velocity": 8.37,
-      "score": 63.6,
-      "tier": "Trending Rocket",
-      "topics": [
-        "acceleration",
-        "diffusion",
-        "diffusion-model",
-        "diffusion-models",
-        "efficient-tuning",
-        "high-quality"
-      ],
-      "pushed_at": "2026-11-01"
-    },
-    {
       "rank": 63,
       "full_name": "GuanYixuan/pyJianYingDraft",
       "url": "https://github.com/GuanYixuan/pyJianYingDraft",
       "description": "轻量、灵活、易上手的Python剪映草稿生成及导出工具，构建全自动化视频剪辑/混剪流水线。本项目的CapCut版本正于 https://github.com/GuanYixuan/pyCapCut 内开发",
       "format": "Shorts & Automation (FFmpeg)",
       "language": "Python",
-      "stars": 5094,
-      "forks": 752,
-      "velocity": 5.88,
-      "score": 63.3,
+      "stars": 5114,
+      "forks": 755,
+      "velocity": 5.9,
+      "score": 63.4,
       "tier": "Rising Skill / Gem",
       "topics": [
         "api",
@@ -1655,8 +1655,8 @@
       "description": "Video editing with Python",
       "format": "Shorts & Automation (FFmpeg)",
       "language": "Python",
-      "stars": 15244,
-      "forks": 2179,
+      "stars": 15249,
+      "forks": 2183,
       "velocity": 3.14,
       "score": 62.9,
       "tier": "Top Video Tool",
@@ -1672,25 +1672,25 @@
     },
     {
       "rank": 65,
-      "full_name": "showlab/Awesome-Video-Diffusion",
-      "url": "https://github.com/showlab/Awesome-Video-Diffusion",
-      "description": "A curated list of recent diffusion models for video generation, editing, and various other applications.",
+      "full_name": "gyoridavid/short-video-maker",
+      "url": "https://github.com/gyoridavid/short-video-maker",
+      "description": "Creates short videos for TikTok, Instagram Reels, and YouTube Shorts using the Model Context Protocol (MCP) and a REST API.",
       "format": "Shorts & Automation (FFmpeg)",
-      "language": "Multi",
-      "stars": 5855,
-      "forks": 389,
-      "velocity": 4.42,
-      "score": 61.9,
+      "language": "TypeScript",
+      "stars": 1533,
+      "forks": 470,
+      "velocity": 2.57,
+      "score": 62.4,
       "tier": "Rising Skill / Gem",
       "topics": [
-        "awesome",
-        "diffusion-models",
-        "motion-customization",
-        "video-editing",
-        "video-generation",
-        "video-generation-evaluation"
+        "faceless-video",
+        "instagram",
+        "instagram-reels",
+        "instagram-reels-automation",
+        "mcp",
+        "model-context-protocol"
       ],
-      "pushed_at": "2026-10-27"
+      "pushed_at": "2026-12-01"
     },
     {
       "rank": 66,
@@ -1699,10 +1699,10 @@
       "description": "programmatic video rendering framework that is actually fast",
       "format": "React Code-to-Video (Remotion)",
       "language": "Rust",
-      "stars": 3182,
-      "forks": 106,
-      "velocity": 1.73,
-      "score": 61.5,
+      "stars": 3261,
+      "forks": 111,
+      "velocity": 1.78,
+      "score": 61.7,
       "tier": "Rising Skill / Gem",
       "topics": [
         "agentic-ai",
@@ -1719,7 +1719,7 @@
       "description": "text and image to video generation: CogVideoX (2024) and CogVideo (ICLR 2023)",
       "format": "Generative AI Video",
       "language": "Python",
-      "stars": 13236,
+      "stars": 13240,
       "forks": 1403,
       "velocity": 8.04,
       "score": 60.9,
@@ -1741,9 +1741,9 @@
       "description": "Claude Opus 5.5 用代码生成视频：全网案例与可直接复制的提示词 | Copy-ready prompts & 54 cases of Opus 5.5 code-rendered videos",
       "format": "React Code-to-Video (Remotion)",
       "language": "Multi",
-      "stars": 1290,
-      "forks": 128,
-      "velocity": 19.83,
+      "stars": 1301,
+      "forks": 130,
+      "velocity": 19.69,
       "score": 59.7,
       "tier": "Trending Rocket",
       "topics": [
@@ -1763,9 +1763,9 @@
       "description": "Background Remover lets you Remove Background from images and video using AI with a simple command line interface that is free and open source.",
       "format": "Shorts & Automation (FFmpeg)",
       "language": "Python",
-      "stars": 8200,
+      "stars": 8201,
       "forks": 663,
-      "velocity": 4.07,
+      "velocity": 4.06,
       "score": 59.6,
       "tier": "Top Video Tool",
       "topics": [
@@ -1780,13 +1780,35 @@
     },
     {
       "rank": 70,
+      "full_name": "PKU-YuanGroup/Helios",
+      "url": "https://github.com/PKU-YuanGroup/Helios",
+      "description": "[TPAMI 2026🔥] Helios: Real Real-Time Long Video Generation Model",
+      "format": "Generative AI Video",
+      "language": "Python",
+      "stars": 2290,
+      "forks": 207,
+      "velocity": 8.34,
+      "score": 59.6,
+      "tier": "Trending Rocket",
+      "topics": [
+        "acceleration",
+        "diffusion",
+        "diffusion-model",
+        "diffusion-models",
+        "efficient-tuning",
+        "high-quality"
+      ],
+      "pushed_at": "2026-11-01"
+    },
+    {
+      "rank": 71,
       "full_name": "RayVentura/ShortGPT",
       "url": "https://github.com/RayVentura/ShortGPT",
       "description": "🚀🎬 ShortGPT - Experimental AI framework for youtube shorts / tiktok channel automation",
       "format": "Shorts & Automation (FFmpeg)",
       "language": "Python",
-      "stars": 8223,
-      "forks": 1196,
+      "stars": 8231,
+      "forks": 1197,
       "velocity": 6.57,
       "score": 58.2,
       "tier": "Top Video Tool",
@@ -1801,7 +1823,7 @@
       "pushed_at": "2025-02-10"
     },
     {
-      "rank": 71,
+      "rank": 72,
       "full_name": "initialcommit-com/git-sim",
       "url": "https://github.com/initialcommit-com/git-sim",
       "description": "The visual layer for Git in your own repos: simulate, record, replay, audit, and share entire Git workflows, wherever you or your agents run them.",
@@ -1809,7 +1831,7 @@
       "language": "Python",
       "stars": 4702,
       "forks": 127,
-      "velocity": 3.13,
+      "velocity": 3.12,
       "score": 58.2,
       "tier": "Rising Skill / Gem",
       "topics": [
@@ -1823,7 +1845,7 @@
       "pushed_at": "2026-10-12"
     },
     {
-      "rank": 72,
+      "rank": 73,
       "full_name": "trykimu/videoeditor",
       "url": "https://github.com/trykimu/videoeditor",
       "description": "Your Creative Copilot for Video Editing",
@@ -1831,7 +1853,7 @@
       "language": "TypeScript",
       "stars": 2317,
       "forks": 259,
-      "velocity": 4.16,
+      "velocity": 4.15,
       "score": 57.6,
       "tier": "Top Video Tool",
       "topics": [
@@ -1845,7 +1867,7 @@
       "pushed_at": "2026-09-10"
     },
     {
-      "rank": 73,
+      "rank": 74,
       "full_name": "lucidrains/imagen-pytorch",
       "url": "https://github.com/lucidrains/imagen-pytorch",
       "description": "Implementation of Imagen, Google's Text-to-Image Neural Network, in Pytorch",
@@ -1866,7 +1888,7 @@
       "pushed_at": "2024-10-07"
     },
     {
-      "rank": 74,
+      "rank": 75,
       "full_name": "OpenTalker/video-retalking",
       "url": "https://github.com/OpenTalker/video-retalking",
       "description": "[SIGGRAPH Asia 2022] VideoReTalking: Audio-based Lip Synchronization for Talking Head Video Editing In the Wild",
@@ -1874,7 +1896,7 @@
       "language": "Python",
       "stars": 7306,
       "forks": 1046,
-      "velocity": 4.75,
+      "velocity": 4.74,
       "score": 56.4,
       "tier": "Top Video Tool",
       "topics": [
@@ -1886,7 +1908,7 @@
       "pushed_at": "2024-08-05"
     },
     {
-      "rank": 75,
+      "rank": 76,
       "full_name": "IgorShadurin/app.yumcut.com",
       "url": "https://github.com/IgorShadurin/app.yumcut.com",
       "description": "YumCut - free AI video generator to turn a prompt into ready vertical videos for TikTok, Reels and YouTube Shorts. Auto script, scenes, voiceover, subtitles and watermark. Built with Next.js. Local-first pipeline + templ",
@@ -1894,7 +1916,7 @@
       "language": "TypeScript",
       "stars": 916,
       "forks": 149,
-      "velocity": 3.15,
+      "velocity": 3.14,
       "score": 56.4,
       "tier": "Trending Rocket",
       "topics": [
@@ -1908,15 +1930,15 @@
       "pushed_at": "2026-11-21"
     },
     {
-      "rank": 76,
+      "rank": 77,
       "full_name": "Tencent-Hunyuan/HunyuanVideo-1.5",
       "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5",
       "description": "HunyuanVideo-1.5: A leading lightweight video generation model",
       "format": "Generative AI Video",
       "language": "Python",
-      "stars": 4625,
+      "stars": 4627,
       "forks": 247,
-      "velocity": 12.31,
+      "velocity": 12.28,
       "score": 55.8,
       "tier": "Top Video Tool",
       "topics": [
@@ -1927,16 +1949,16 @@
       "pushed_at": "2026-04-10"
     },
     {
-      "rank": 77,
+      "rank": 78,
       "full_name": "haidrrrry/claude-remotion-skill",
       "url": "https://github.com/haidrrrry/claude-remotion-skill",
       "description": "Open-source Claude agent skill that teaches Claude Code, Claude Desktop & Claude AI to create and edit professional motion graphics videos with Remotion. AI video editing, B-roll, captions, sound design — from one prompt",
       "format": "React Code-to-Video (Remotion)",
       "language": "TypeScript",
-      "stars": 1470,
-      "forks": 198,
-      "velocity": 8.61,
-      "score": 54.0,
+      "stars": 1495,
+      "forks": 202,
+      "velocity": 8.71,
+      "score": 54.2,
       "tier": "Trending Rocket",
       "topics": [
         "ai-agents",
@@ -1949,7 +1971,7 @@
       "pushed_at": "2026-08-12"
     },
     {
-      "rank": 78,
+      "rank": 79,
       "full_name": "jeertmans/manim-slides",
       "url": "https://github.com/jeertmans/manim-slides",
       "description": "Tool for live presentations using manim",
@@ -1971,7 +1993,7 @@
       "pushed_at": "2026-11-30"
     },
     {
-      "rank": 79,
+      "rank": 80,
       "full_name": "ChenHsing/Awesome-Video-Diffusion-Models",
       "url": "https://github.com/ChenHsing/Awesome-Video-Diffusion-Models",
       "description": "[CSUR] A Survey on Video Diffusion Models",
@@ -1979,7 +2001,7 @@
       "language": "Multi",
       "stars": 2333,
       "forks": 124,
-      "velocity": 1.92,
+      "velocity": 1.91,
       "score": 53.9,
       "tier": "Top Video Tool",
       "topics": [
@@ -1993,15 +2015,15 @@
       "pushed_at": "2026-09-04"
     },
     {
-      "rank": 80,
+      "rank": 81,
       "full_name": "ali-vilab/VACE",
       "url": "https://github.com/ali-vilab/VACE",
       "description": "[ICCV 2025] Official implementations for paper: VACE: All-in-One Video Creation and Editing",
       "format": "Shorts & Automation (FFmpeg)",
       "language": "Python",
-      "stars": 4079,
+      "stars": 4081,
       "forks": 302,
-      "velocity": 6.45,
+      "velocity": 6.44,
       "score": 53.4,
       "tier": "Top Video Tool",
       "topics": [
@@ -2011,15 +2033,15 @@
       "pushed_at": "2025-10-17"
     },
     {
-      "rank": 81,
+      "rank": 82,
       "full_name": "AILab-CVC/VideoCrafter",
       "url": "https://github.com/AILab-CVC/VideoCrafter",
       "description": "VideoCrafter2: Overcoming Data Limitations for High-Quality Video Diffusion Models",
       "format": "Generative AI Video",
       "language": "Python",
-      "stars": 5118,
+      "stars": 5120,
       "forks": 416,
-      "velocity": 3.83,
+      "velocity": 3.82,
       "score": 53.0,
       "tier": "Top Video Tool",
       "topics": [
@@ -2030,7 +2052,7 @@
       "pushed_at": "2026-01-09"
     },
     {
-      "rank": 82,
+      "rank": 83,
       "full_name": "AzurIce/ranim",
       "url": "https://github.com/AzurIce/ranim",
       "description": "An animation engine implemented in rust, inspired by manim and JAnim",
@@ -2047,16 +2069,16 @@
         "ranim",
         "rust"
       ],
-      "pushed_at": "2026-11-24"
+      "pushed_at": "2026-12-01"
     },
     {
-      "rank": 83,
+      "rank": 84,
       "full_name": "Picsart-AI-Research/Text2Video-Zero",
       "url": "https://github.com/Picsart-AI-Research/Text2Video-Zero",
       "description": "[ICCV 2023 Oral] Text-to-Image Diffusion Models are Zero-Shot Video Generators",
       "format": "Shorts & Automation (FFmpeg)",
       "language": "Python",
-      "stars": 4250,
+      "stars": 4251,
       "forks": 391,
       "velocity": 3.15,
       "score": 51.6,
@@ -2068,13 +2090,13 @@
       "pushed_at": "2023-05-06"
     },
     {
-      "rank": 84,
+      "rank": 85,
       "full_name": "openvideodev/react-video-editor",
       "url": "https://github.com/openvideodev/react-video-editor",
       "description": "Online react video editor using remotion. Capcut and canva clone.",
       "format": "React Code-to-Video (Remotion)",
       "language": "TypeScript",
-      "stars": 1848,
+      "stars": 1849,
       "forks": 419,
       "velocity": 2.17,
       "score": 51.3,
@@ -2089,7 +2111,7 @@
       "pushed_at": "2026-06-30"
     },
     {
-      "rank": 85,
+      "rank": 86,
       "full_name": "Wing900/ManimCat",
       "url": "https://github.com/Wing900/ManimCat",
       "description": "EN: ManimCat: AI-generated math animations from natural language. High-quality Manim rendering with LaTeX support and auto-code fixing. 中: ManimCat：AI 数学动画生成器。支持描述即视频，内置 LaTeX 与代码纠错，让数学动效触手可及。",
@@ -2111,7 +2133,7 @@
       "pushed_at": "2026-11-11"
     },
     {
-      "rank": 86,
+      "rank": 87,
       "full_name": "J-Rios/TLG_JoinCaptchaBot",
       "url": "https://github.com/J-Rios/TLG_JoinCaptchaBot",
       "description": "Telegram Bot to verify if users joining a group are human. The Bot sends a captcha challenge to each new user and removes those who fail to solve it within a specified time.",
@@ -2133,7 +2155,7 @@
       "pushed_at": "2026-11-25"
     },
     {
-      "rank": 87,
+      "rank": 88,
       "full_name": "YangLing0818/Diffusion-Models-Papers-Survey-Taxonomy",
       "url": "https://github.com/YangLing0818/Diffusion-Models-Papers-Survey-Taxonomy",
       "description": "Diffusion model papers, survey, and taxonomy",
@@ -2141,7 +2163,7 @@
       "language": "Multi",
       "stars": 3367,
       "forks": 258,
-      "velocity": 2.19,
+      "velocity": 2.18,
       "score": 48.8,
       "tier": "Top Video Tool",
       "topics": [
@@ -2155,13 +2177,13 @@
       "pushed_at": "2025-09-27"
     },
     {
-      "rank": 88,
+      "rank": 89,
       "full_name": "helblazer811/ManimML",
       "url": "https://github.com/helblazer811/ManimML",
       "description": "ManimML is a project focused on providing animations and visualizations of common machine learning concepts with the Manim Community Library.",
       "format": "Explainer Animation (Manim)",
       "language": "Python",
-      "stars": 3531,
+      "stars": 3532,
       "forks": 226,
       "velocity": 2.0,
       "score": 48.5,
@@ -2174,28 +2196,6 @@
         "visualization"
       ],
       "pushed_at": "2024-06-22"
-    },
-    {
-      "rank": 89,
-      "full_name": "gyoridavid/short-video-maker",
-      "url": "https://github.com/gyoridavid/short-video-maker",
-      "description": "Creates short videos for TikTok, Instagram Reels, and YouTube Shorts using the Model Context Protocol (MCP) and a REST API.",
-      "format": "Shorts & Automation (FFmpeg)",
-      "language": "TypeScript",
-      "stars": 1532,
-      "forks": 468,
-      "velocity": 2.57,
-      "score": 47.4,
-      "tier": "Top Video Tool",
-      "topics": [
-        "faceless-video",
-        "instagram",
-        "instagram-reels",
-        "instagram-reels-automation",
-        "mcp",
-        "model-context-protocol"
-      ],
-      "pushed_at": "2025-06-21"
     },
     {
       "rank": 90,
@@ -2227,8 +2227,8 @@
       "format": "React Code-to-Video (Remotion)",
       "language": "TypeScript",
       "stars": 1333,
-      "forks": 137,
-      "velocity": 1.14,
+      "forks": 138,
+      "velocity": 1.13,
       "score": 46.2,
       "tier": "Top Video Tool",
       "topics": [
@@ -2247,7 +2247,7 @@
       "description": "A database with many Manim users and content creators",
       "format": "Explainer Animation (Manim)",
       "language": "Multi",
-      "stars": 551,
+      "stars": 552,
       "forks": 110,
       "velocity": 0.3,
       "score": 46.1,
@@ -2271,7 +2271,7 @@
       "language": "Python",
       "stars": 1518,
       "forks": 202,
-      "velocity": 2.33,
+      "velocity": 2.32,
       "score": 45.7,
       "tier": "Top Video Tool",
       "topics": [
@@ -2290,7 +2290,7 @@
       "description": "Generate a video script, voice and a talking face completely with AI",
       "format": "AI Avatar & Lip-Sync",
       "language": "Jupyter Notebook",
-      "stars": 553,
+      "stars": 554,
       "forks": 112,
       "velocity": 0.63,
       "score": 44.7,
