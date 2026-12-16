@@ -1,14 +1,19 @@
-# 🎬 Video Skills Hub — Top Video Repos, Visual Comparison & 30 Viral SKILL.md Templates
+# 🎬 Video Skills Hub — Top Video Repos, Stack Wizard & 33 Viral SKILL.md Templates
 
 [![CI Validation & Tests](https://github.com/hemant2ai/Video-Skills-Hub/actions/workflows/ci.yml/badge.svg)](https://github.com/hemant2ai/Video-Skills-Hub/actions/workflows/ci.yml)
 [![Auto-Sync Video Repos](https://github.com/hemant2ai/Video-Skills-Hub/actions/workflows/auto-radar.yml/badge.svg)](https://github.com/hemant2ai/Video-Skills-Hub/actions/workflows/auto-radar.yml)
 
-**A centralized, auto-updated hub for AI & programmatic video creation — tracking top open-source video repositories, visually comparing every video skill format, and shipping 30 customizable `SKILL.md` templates directly installable into Antigravity & Claude Code.**
+**A centralized, auto-updated hub for AI & programmatic video creation — tracking top open-source video repositories every 6 hours, matching your hardware to the right stack, and shipping 33 customizable `SKILL.md` templates + executable FFmpeg recipes.**
 
-- **Interactive Video Skills Studio (GitHub Pages):** [`https://hemant2ai.github.io/Video-Skills-Hub/`](https://hemant2ai.github.io/Video-Skills-Hub/)
+- **Interactive Video Skills Studio & Stack Wizard (GitHub Pages):** [`https://hemant2ai.github.io/Video-Skills-Hub/`](https://hemant2ai.github.io/Video-Skills-Hub/)
+- **5-Minute Executable Starter Recipes:** [`recipes/README.md`](recipes/README.md) (9:16 crop, `-14 LUFS`, silence removal, burned captions)
 - **Step-by-Step Tutorial:** [`TUTORIAL.md`](TUTORIAL.md)
-- **30 Customizable Agent Skills:** [`skills/`](skills/)
+- **33 Customizable Agent Skills:** [`skills/`](skills/)
 - **Format Comparison Matrix:** [`formats.json`](formats.json)
+
+### What This Repo Is (and Is Not)
+- **Is:** A unified control plane—live 6-hour GitHub radar + hardware-aware Stack Wizard + 33 installable `SKILL.md` agent workflows + copy-paste FFmpeg recipes.
+- **Is Not:** A standalone video-rendering binary or GPU inference engine (it routes you to the right engine—FFmpeg, Remotion, Hyperframes, Manim, or ComfyUI/LTX/Wan—and gives your AI agent the exact instructions to drive it).
 
 ---
 
@@ -34,7 +39,7 @@
 
 ## ⚡ Quick Tutorial & Direct Integration (Antigravity / Claude Code)
 
-Read the full walkthrough in **[TUTORIAL.md](TUTORIAL.md)** or install all **30 video skills** in one command:
+Read the full walkthrough in **[TUTORIAL.md](TUTORIAL.md)** or install all **33 video skills** in one command:
 
 ```bash
 git clone https://github.com/hemant2ai/Video-Skills-Hub.git
@@ -58,7 +63,7 @@ python skill_customizer.py --skill viral-hook-shorts --creator mrbeast --niche "
 
 ---
 
-## 🧩 All 30 Ready-Made `SKILL.md` Templates
+## 🧩 All 33 Ready-Made `SKILL.md` Templates
 
 <!-- SKILLS_LIST:START -->
 | Skill Template | Category | Best Use Case |
@@ -129,6 +134,11 @@ python skill_customizer.py --skill viral-hook-shorts --creator mrbeast --niche "
 
 ⭐ **Star this repo if these video skills, visual previews, and rankings help your content go viral!**
 ---
+
+## 🧪 Run Tests Locally
+```bash
+python -m unittest discover -s tests -v
+```
 
 ## Mandatory Disclaimers & Open-Source Limitations
 
