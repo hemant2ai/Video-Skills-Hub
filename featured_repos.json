@@ -8,5 +8,9 @@
   { "repo": "heygen-com/hyperframes", "format": "Web / HTML-to-Video" },
   { "repo": "OpenMontageInc/OpenMontage", "format": "Generative AI Video" },
   { "repo": "hpcaitech/Open-Sora", "format": "Generative AI Video" },
-  { "repo": "Wan-Video/Wan2.1", "format": "Generative AI Video" }
+  { "repo": "Wan-Video/Wan2.1", "format": "Generative AI Video" },
+  { "repo": "Lightricks/ComfyUI-LTXVideo", "format": "Generative AI Video" },
+  { "repo": "AEmotionStudio/ComfyUI-FFMPEGA", "format": "Shorts & Automation (FFmpeg)" },
+  { "repo": "ArcReel/ArcReel", "format": "Shorts & Automation (FFmpeg)" },
+  { "repo": "social-media-skills/remotion-shorts-skill", "format": "React Code-to-Video (Remotion)" }
 ]

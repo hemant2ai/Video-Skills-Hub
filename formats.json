@@ -53,7 +53,7 @@
   },
   {
     "id": "genai-video",
-    "name": "Generative AI Video (Omni Flash / Open-Sora / Wan)",
+    "name": "Generative AI Video (ComfyUI / LTX-2.5 / Wan 2.2 / Omni)",
     "preview": "assets/previews/genai-video.svg",
     "best_for": "Cinematic storytelling, commercial hooks, product B-roll, image-to-video",
     "speed": "Medium (10–60s/clip)",

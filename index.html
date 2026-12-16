@@ -340,8 +340,17 @@
               <option value="avatar-lipsync">Talking-Head Presenter / Multilingual Dubbing</option>
             </select>
           </div>
+          <div class="field" style="margin-bottom: 0;">
+            <label for="gpu-select">Your Hardware / Budget</label>
+            <select id="gpu-select">
+              <option value="cpu">CPU / Zero-GPU ($0 Local)</option>
+              <option value="gpu">12–24GB Local GPU (ComfyUI / Wan 2.2 / LTX-2.5)</option>
+              <option value="cloud">Cloud API / Fastest Setup</option>
+            </select>
+          </div>
         </div>
         <div id="format-recommendation" class="winner-banner"></div>
+        <div id="stack-wizard-out" class="winner-banner" style="margin-top:10px;border-color:var(--blue);"></div>
       </div>
 
       <div id="preview-gallery" class="preview-grid"></div>
@@ -759,7 +768,9 @@ python install_skills.py --target all</div>
         document.getElementById(id).addEventListener("input", renderLeaderboard);
         document.getElementById(id).addEventListener("change", renderLeaderboard);
       });
-      document.getElementById("goal-select").addEventListener("change", renderComparison);
+      document.getElementById("goal-select").addEventListener("change", () => { renderComparison(); renderStackWizard(); });
+      document.getElementById("gpu-select").addEventListener("change", renderStackWizard);
+      renderStackWizard();
       document.getElementById("st-cat").addEventListener("change", populateSkillDropdown);
       ["st-skill", "st-creator", "st-custom-creator", "st-niche", "st-platform", "st-duration", "st-hook"].forEach(id => {
         document.getElementById(id).addEventListener("input", renderSkillStudio);
@@ -795,6 +806,24 @@ python install_skills.py --target all</div>
         });
         window.open(`https://github.com/hemant2ai/Video-Skills-Hub/issues/new?${params.toString()}`, "_blank", "noopener,noreferrer");
       });
+    }
+
+    function renderStackWizard() {
+      const goal = document.getElementById("goal-select").value;
+      const gpu = document.getElementById("gpu-select").value;
+      const box = document.getElementById("stack-wizard-out");
+      if (!box) return;
+      let rec = { repo: "heygen-com/hyperframes", skill: "saas-demo-remotion", cmd: "python install_skills.py --target antigravity" };
+      if (gpu === "gpu" && (goal === "genai-video" || goal === "ffmpeg-shorts")) {
+        rec = { repo: "Lightricks/ComfyUI-LTXVideo + Wan 2.2", skill: "comfyui-ltx-wan-pipeline", cmd: "python skill_customizer.py --skill comfyui-ltx-wan-pipeline --platform \"YouTube Shorts\"" };
+      } else if (goal === "ffmpeg-shorts") {
+        rec = { repo: "AEmotionStudio/ComfyUI-FFMPEGA / MoneyPrinterTurbo", skill: "viral-hook-shorts", cmd: "ffmpeg -i input.mp4 -vf \"crop=ih*9/16:ih,scale=1080:1920\" -af \"loudnorm=I=-14\" out.mp4" };
+      } else if (goal === "remotion") {
+        rec = { repo: "social-media-skills/remotion-shorts-skill", skill: "changelog-to-shorts", cmd: "python skill_customizer.py --skill changelog-to-shorts --duration 30" };
+      } else if (goal === "manim") {
+        rec = { repo: "ManimCommunity/manim", skill: "tech-explainer-manim", cmd: "python skill_customizer.py --skill tech-explainer-manim --niche \"AI Systems\"" };
+      }
+      box.innerHTML = `<strong>🧙 Recommended Stack:</strong> <code>${rec.repo}</code> &bull; Skill: <code>${rec.skill}</code><br/><span class="sub-text">Quick command: <code>${rec.cmd}</code></span>`;
     }
 
     window.addEventListener("DOMContentLoaded", init);
